@@ -108,7 +108,24 @@
     "r1797020290237": "Dodatki i polewy",
     "r1797020291081": "Dania główne",
     "r1797020291911": "Dania główne",
-    "r1797020292814": "Dania główne"
+    "r1797020292814": "Dania główne",
+    "r1797021874841": "Śniadania",
+    "r1797021875714": "Dodatki i polewy",
+    "r1797021876567": "Zupy",
+    "r1797021877444": "Dania główne",
+    "r1797021878386": "Dodatki i polewy",
+    "r1797021879324": "Dania główne",
+    "r1797021880199": "Desery",
+    "r1797021881091": "Dania główne",
+    "r1797021881916": "Pieczywo",
+    "r1797021882778": "Desery",
+    "r1797021883621": "Dania główne",
+    "r1797021884549": "Desery",
+    "r1797021885453": "Dania główne",
+    "r1797021886345": "Dania główne",
+    "r1797021887245": "Dodatki i polewy",
+    "r1797021888123": "Śniadania",
+    "r1797021888943": "Desery"
   },
   "podkategorie": [],
   "przypisania": {
@@ -3250,39 +3267,39 @@
       "title": "Tortilla z jajkiem, kurczakiem i awokado",
       "intro": "",
       "minutes": 30,
-      "servings": null,
+      "servings": 1,
       "ingredients": [
         [
           "w1797019950645-0",
-          0
+          1
         ],
         [
           "jajko",
-          0
+          1
         ],
         [
           "w1797019950646-2",
-          0
+          25
         ],
         [
           "w1797019950646-3",
-          0
+          20
         ],
         [
           "w1797019950646-4",
-          0
+          0.25
         ],
         [
           "w1797019950647-5",
-          0
+          50
         ],
         [
           "w1797019950647-6",
-          0
+          15
         ],
         [
           "w1797019950647-7",
-          0
+          70
         ]
       ],
       "steps": [
@@ -3391,7 +3408,7 @@
         ],
         [
           "w1797015283001-1",
-          0
+          3
         ],
         [
           "oliwa",
@@ -3419,7 +3436,7 @@
         ],
         [
           "w1797019950647-5",
-          0
+          80
         ]
       ],
       "steps": [
@@ -3621,6 +3638,1248 @@
         "Smażyć z obu stron na rozgrzanym oleju na złoto. Odsączyć na ręczniku papierowym.",
         "Z przypraw, keczupu, sosu sojowego, soku z cytryny i wody zrobić marynatę. Obtoczyć w niej boczniaki.",
         "Posypać sezamem i szczypiorkiem."
+      ]
+    },
+    {
+      "id": "r1797021874841",
+      "title": "Zapiekany bajgiel z jajkiem i mozzarellą",
+      "intro": "Z Instagrama (foodbyok). Na 1 bajgiel (2 połówki). Ilości oszacowane, w poście ich nie ma.",
+      "minutes": null,
+      "servings": null,
+      "ingredients": [
+        [
+          "w1797021874840-0",
+          1
+        ],
+        [
+          "oliwa",
+          1
+        ],
+        [
+          "w1797021874840-2",
+          20
+        ],
+        [
+          "jajko",
+          2
+        ],
+        [
+          "w1797019950647-5",
+          60
+        ],
+        [
+          "w1797021874840-5",
+          30
+        ],
+        [
+          "w1797015284960-13",
+          0
+        ],
+        [
+          "w1797015284960-14",
+          0
+        ],
+        [
+          "w1797021874841-8",
+          0.5
+        ],
+        [
+          "w1797021874841-9",
+          1
+        ]
+      ],
+      "steps": [
+        "Bajgiel przekroić na pół i polać oliwą.",
+        "Nałożyć szpinak lub rukolę, a do środka ostrożnie wbić jajka.",
+        "Dodać pokrojone pomidorki i mozzarellę, doprawić solą i pieprzem.",
+        "Piec ok. 20–25 min w 180°C.",
+        "Posypać ziołami toskańskimi i natką pietruszki."
+      ]
+    },
+    {
+      "id": "r1797021875714",
+      "title": "Rulon z ciasta francuskiego z szynką i kukurydzą",
+      "intro": "Z Instagrama (healthyfood_martyna), przekąska na sylwestra. Ilości oszacowane na podstawie podobnych przepisów.",
+      "minutes": null,
+      "servings": null,
+      "ingredients": [
+        [
+          "w1797020291080-6",
+          2
+        ],
+        [
+          "w1797021875713-2",
+          3
+        ],
+        [
+          "w1797015284960-13",
+          0
+        ],
+        [
+          "w1797015284960-14",
+          0
+        ],
+        [
+          "w1797020288504-4",
+          0.5
+        ],
+        [
+          "w1797021875714-6",
+          0.5
+        ],
+        [
+          "w1797021875714-8",
+          1
+        ],
+        [
+          "w1797021875714-9",
+          150
+        ],
+        [
+          "w1797021875714-10",
+          2
+        ],
+        [
+          "w1797015287181-2",
+          0.5
+        ],
+        [
+          "w1797019950646-3",
+          150
+        ]
+      ],
+      "groups": [
+        {
+          "name": "Sos",
+          "size": 6
+        },
+        {
+          "name": "Rulon",
+          "size": 5
+        }
+      ],
+      "steps": [
+        "Składniki sosu wymieszać i posmarować nim ciasto.",
+        "Wyłożyć szynkę, szczypiorek, kukurydzę i starty ser.",
+        "Ciasno zwinąć w rulon, żeby nic nie wypadało, i pokroić na kawałki.",
+        "Ułożyć na blaszce z papierem do pieczenia i piec 15–20 min w 180°C."
+      ]
+    },
+    {
+      "id": "r1797021876567",
+      "title": "Pomidorówka",
+      "intro": "Z Instagrama (mamo_ciacho). Ilość bulionu zależy od tego, jak intensywna ma być zupa.",
+      "minutes": null,
+      "servings": null,
+      "ingredients": [
+        [
+          "w1797015284960-12",
+          2
+        ],
+        [
+          "w1797015315218-3",
+          1
+        ],
+        [
+          "w1797015284959-6",
+          1.5
+        ],
+        [
+          "w1797015284959-8",
+          1250
+        ],
+        [
+          "w1797015283951-0",
+          1
+        ]
+      ],
+      "steps": [
+        "W poście nie ma opisu przygotowania."
+      ]
+    },
+    {
+      "id": "r1797021877444",
+      "title": "Spaghetti carbonara",
+      "intro": "Z Instagrama (matsuchecki).",
+      "minutes": null,
+      "servings": 2,
+      "ingredients": [
+        [
+          "w1797015283951-0",
+          4
+        ],
+        [
+          "jajko",
+          1
+        ],
+        [
+          "w1797021877444-2",
+          100
+        ],
+        [
+          "w1797021877444-3",
+          100
+        ],
+        [
+          "w1797021877444-4",
+          200
+        ],
+        [
+          "w1797021877444-5",
+          0
+        ],
+        [
+          "w1797015284960-13",
+          0
+        ]
+      ],
+      "steps": [
+        "Guanciale pokroić w paski, wrzucić na zimną patelnię i podsmażać na małym ogniu, aż będzie chrupiące i odda tłuszcz.",
+        "Ziarna pieprzu uprażyć na suchej patelni i rozgnieść w moździerzu.",
+        "Spaghetti ugotować al dente w osolonej wodzie.",
+        "W misce wymieszać żółtka, jajko, starte pecorino i dużo pieprzu na gęstą masę.",
+        "Odcedzony makaron (zachować trochę wody) wrzucić do miski z sosem, dodać odrobinę gorącej wody i szybko mieszać, aż sos zgęstnieje. W razie potrzeby postawić miskę nad garnkiem z gorącą wodą.",
+        "Dodać guanciale z tłuszczem i wymieszać. Posypać pecorino i pieprzem."
+      ]
+    },
+    {
+      "id": "r1797021878386",
+      "title": "Lemoniada (syrop)",
+      "intro": "Z Instagrama (travelovcy). Wychodzi ok. 1 l syropu.",
+      "minutes": null,
+      "servings": null,
+      "ingredients": [
+        [
+          "w1797015298456-7",
+          2
+        ],
+        [
+          "w1797015309778-9",
+          500
+        ],
+        [
+          "cukier",
+          500
+        ],
+        [
+          "w1797021878386-3",
+          5
+        ]
+      ],
+      "steps": [
+        "W poście nie ma opisu przygotowania syropu. Do szklanki wody dodać ok. 2 łyżki syropu."
+      ]
+    },
+    {
+      "id": "r1797021879324",
+      "title": "Burgery z kurczakiem zapiekane w naczyniu",
+      "intro": "Z Instagrama (karolkamaja).",
+      "minutes": null,
+      "servings": 6,
+      "ingredients": [
+        [
+          "czosnek",
+          1
+        ],
+        [
+          "w1797020291080-3",
+          20
+        ],
+        [
+          "w1797021879322-3",
+          150
+        ],
+        [
+          "w1797021879322-4",
+          75
+        ],
+        [
+          "w1797021879322-5",
+          20
+        ],
+        [
+          "w1797020292814-6",
+          1
+        ],
+        [
+          "w1797021879322-7",
+          1
+        ],
+        [
+          "w1797021879322-8",
+          0.5
+        ],
+        [
+          "w1797021879322-9",
+          1
+        ],
+        [
+          "w1797021879322-10",
+          1
+        ],
+        [
+          "w1797021879323-11",
+          1
+        ],
+        [
+          "w1797015284960-13",
+          0
+        ],
+        [
+          "w1797015284960-14",
+          0
+        ],
+        [
+          "w1797021879323-15",
+          6
+        ],
+        [
+          "w1797019950646-3",
+          120
+        ],
+        [
+          "w1797021879323-17",
+          500
+        ],
+        [
+          "w1797021875713-2",
+          3
+        ],
+        [
+          "w1797021879323-19",
+          2
+        ],
+        [
+          "w1797015316727-6",
+          15
+        ],
+        [
+          "w1797015284960-12",
+          2
+        ],
+        [
+          "w1797021879324-22",
+          1
+        ]
+      ],
+      "groups": [
+        {
+          "name": "Sos",
+          "size": 13
+        },
+        {
+          "name": "Burgery",
+          "size": 8
+        }
+      ],
+      "steps": [
+        "Składniki sosu wymieszać w rondelku, zagotować i gotować na małym ogniu ok. 5 min.",
+        "Kurczaka pokrojonego na kawałki 3–4 cm zamarynować w sosie na 20 min, potem piec w marynacie 15 min w 180°C i pokroić drobniej.",
+        "Natkę wymieszać z jogurtem i majonezem.",
+        "W naczyniu żaroodpornym złożyć burgery: ser, sos jogurtowy, sól i pieprz, kurczak, mozzarella. Przykryć wierzchem bułki.",
+        "Wierzch bułek posmarować roztopionym masłem z natką i piec 10 min w 170°C."
+      ]
+    },
+    {
+      "id": "r1797021880199",
+      "title": "Kołacze cynamonowe",
+      "intro": "Z Instagrama (ks.naszechwile).",
+      "minutes": null,
+      "servings": null,
+      "ingredients": [
+        [
+          "w1797015280980-6",
+          25
+        ],
+        [
+          "w1797015286522-3",
+          2
+        ],
+        [
+          "w1797015280980-7",
+          1
+        ],
+        [
+          "w1797015290622-1",
+          125
+        ],
+        [
+          "maka",
+          500
+        ],
+        [
+          "w1797015282293-1",
+          1
+        ],
+        [
+          "maslo",
+          80
+        ],
+        [
+          "maslo",
+          30
+        ],
+        [
+          "w1797015280980-7",
+          3
+        ],
+        [
+          "w1797021880199-12",
+          2
+        ]
+      ],
+      "groups": [
+        {
+          "name": "Rozczyn",
+          "size": 4
+        },
+        {
+          "name": "Ciasto",
+          "size": 3
+        },
+        {
+          "name": "Do posmarowania",
+          "size": 3
+        }
+      ],
+      "steps": [
+        "W poście jest tylko pieczenie: kołacze piec na stojąco 20 min w 180°C (góra–dół)."
+      ]
+    },
+    {
+      "id": "r1797021881091",
+      "title": "Smash burgery z sosem serowym",
+      "intro": "Z Instagrama (zarazsienajem). Na 2 podwójne burgery. Ilość ogórków oszacowana.",
+      "minutes": null,
+      "servings": 2,
+      "ingredients": [
+        [
+          "w1797021879323-15",
+          2
+        ],
+        [
+          "w1797021881088-2",
+          340,
+          360
+        ],
+        [
+          "w1797021881089-3",
+          2
+        ],
+        [
+          "w1797021881089-4",
+          4
+        ],
+        [
+          "w1797015284960-13",
+          0
+        ],
+        [
+          "w1797015284960-14",
+          0
+        ],
+        [
+          "w1797021881089-8",
+          450
+        ],
+        [
+          "w1797015284959-6",
+          1
+        ],
+        [
+          "w1797021881089-10",
+          1
+        ],
+        [
+          "w1797015284960-13",
+          0
+        ],
+        [
+          "w1797015284960-12",
+          1
+        ],
+        [
+          "czosnek",
+          1
+        ],
+        [
+          "maslo",
+          30
+        ],
+        [
+          "w1797015286522-3",
+          2
+        ],
+        [
+          "w1797015290622-1",
+          300
+        ],
+        [
+          "w1797015299199-8",
+          30
+        ],
+        [
+          "w1797021881089-4",
+          4
+        ],
+        [
+          "w1797015284960-13",
+          0
+        ],
+        [
+          "w1797021881090-21",
+          1
+        ],
+        [
+          "w1797021881091-22",
+          0.33
+        ],
+        [
+          "w1797021875713-2",
+          2
+        ],
+        [
+          "w1797020291080-6",
+          2
+        ],
+        [
+          "w1797021881091-26",
+          2
+        ],
+        [
+          "cebula",
+          0.5
+        ]
+      ],
+      "groups": [
+        {
+          "name": "Burgery",
+          "size": 6
+        },
+        {
+          "name": "Karmelizowana cebula",
+          "size": 6
+        },
+        {
+          "name": "Sos serowy",
+          "size": 8
+        },
+        {
+          "name": "Sos burgerowy",
+          "size": 4
+        }
+      ],
+      "steps": [
+        "Cebulę pokroić w piórka i podsmażyć na maśle, dodać ocet, sól i cukier. Karmelizować, mieszając, na złotobrązowo.",
+        "Składniki sosu burgerowego wymieszać.",
+        "Tuż przed smażeniem burgerów zrobić sos serowy: na roztopionym maśle chwilę smażyć mąkę, stopniowo wlewać ciepłe mleko, mieszając. Gdy zgęstnieje, dodać parmezan, ser topiony i przyprawy, mieszać do roztopienia.",
+        "Mięso podzielić na 4 kulki po 85–90 g i mocno przyprawić. Kłaść na mocno rozgrzaną patelnię, przykryć papierem do pieczenia i mocno docisnąć.",
+        "Po 70–90 s obrócić, położyć plaster sera i smażyć, aż się roztopi.",
+        "Bułki podsmażyć na maśle, posmarować sosem burgerowym, ułożyć po 2 porcje mięsa, ogórka i cebulę. Podawać na sosie serowym."
+      ]
+    },
+    {
+      "id": "r1797021881916",
+      "title": "Focaccia",
+      "intro": "Z Instagrama (matsuchecki). Na blachę ok. 30 × 40 cm. Ciasto rośnie w lodówce 12–24 h. Oliwki: garść.",
+      "minutes": null,
+      "servings": null,
+      "ingredients": [
+        [
+          "maka",
+          500
+        ],
+        [
+          "w1797021881916-1",
+          400
+        ],
+        [
+          "w1797021881916-2",
+          10
+        ],
+        [
+          "w1797021881916-3",
+          1
+        ],
+        [
+          "w1797015280980-6",
+          3
+        ],
+        [
+          "w1797020291080-3",
+          30
+        ],
+        [
+          "w1797021881916-6",
+          50
+        ],
+        [
+          "w1797021881916-7",
+          5
+        ],
+        [
+          "w1797021881916-8",
+          0
+        ]
+      ],
+      "steps": [
+        "Wymieszać zimną wodę z drożdżami i solą, dodać mąkę i krótko wyrobić (2–3 min). Zamiast świeżych drożdży: 1 g instant.",
+        "Co 30 min rozciągnąć i złożyć ciasto na 4 strony (3–4 razy). Trzymać ok. 2 h w temperaturze pokojowej.",
+        "Wstawić na 12–24 h do lodówki.",
+        "Wyłożyć na mocno naoliwioną blachę i delikatnie rozciągnąć. Odstawić na 2–3 h, aż napuszy.",
+        "Palcami zrobić głębokie wgłębienia, polać oliwą, wcisnąć oliwki i rozmaryn, posypać grubą solą.",
+        "Piec 18–25 min w 250°C, aż będzie złota i chrupiąca."
+      ]
+    },
+    {
+      "id": "r1797021882778",
+      "title": "Churros",
+      "intro": "Z Instagrama (przepeace). Najlepsze z gorącą czekoladą lub nutellą.",
+      "minutes": null,
+      "servings": null,
+      "ingredients": [
+        [
+          "w1797015309778-9",
+          250
+        ],
+        [
+          "cukier",
+          15
+        ],
+        [
+          "w1797015280980-4",
+          0.25
+        ],
+        [
+          "maslo",
+          40
+        ],
+        [
+          "maka",
+          150
+        ],
+        [
+          "jajko",
+          1
+        ],
+        [
+          "w1797015294916-6",
+          0
+        ],
+        [
+          "cukier",
+          100
+        ],
+        [
+          "w1797021880199-12",
+          1
+        ]
+      ],
+      "groups": [
+        {
+          "name": "Ciasto",
+          "size": 6
+        },
+        {
+          "name": "Do smażenia i obtoczenia",
+          "size": 3
+        }
+      ],
+      "steps": [
+        "Wodę, cukier, sól i masło podgrzać do zagotowania, aż masło się rozpuści.",
+        "Zdjąć z ognia, wsypać mąkę, postawić na mały ogień i energicznie mieszać, aż ciasto będzie gładkie i odejdzie od garnka.",
+        "Lekko przestudzić, dodać jajko i wymieszać na gęstą masę.",
+        "Przełożyć do rękawa z tylką gwiazdką i wyciskać paski na olej rozgrzany do 180°C.",
+        "Smażyć na złoto, odsączyć i jeszcze ciepłe obtoczyć w cukrze z cynamonem."
+      ]
+    },
+    {
+      "id": "r1797021883621",
+      "title": "Kurczak w sosie miodowo-czosnkowym",
+      "intro": "Z Instagrama (chann.cooks), przetłumaczone z angielskiego.",
+      "minutes": null,
+      "servings": null,
+      "ingredients": [
+        [
+          "kurczak",
+          500
+        ],
+        [
+          "jajko",
+          1
+        ],
+        [
+          "w1797015286522-3",
+          4
+        ],
+        [
+          "w1797021883619-4",
+          4
+        ],
+        [
+          "w1797021883620-5",
+          1
+        ],
+        [
+          "w1797020288504-4",
+          3
+        ],
+        [
+          "w1797021879322-7",
+          1
+        ],
+        [
+          "w1797021883620-8",
+          1
+        ],
+        [
+          "w1797015284960-13",
+          0
+        ],
+        [
+          "w1797015281653-6",
+          3,
+          4
+        ],
+        [
+          "czosnek",
+          3,
+          4
+        ],
+        [
+          "w1797021883620-13",
+          1
+        ],
+        [
+          "w1797020291080-5",
+          1
+        ],
+        [
+          "w1797021883620-15",
+          1
+        ],
+        [
+          "w1797021883620-16",
+          2
+        ],
+        [
+          "w1797015289282-2",
+          3
+        ],
+        [
+          "w1797021883621-18",
+          2
+        ],
+        [
+          "w1797015284960-12",
+          1.5
+        ],
+        [
+          "w1797020292814-8",
+          0
+        ]
+      ],
+      "groups": [
+        {
+          "name": "Kurczak",
+          "size": 10
+        },
+        {
+          "name": "Sos",
+          "size": 9
+        }
+      ],
+      "steps": [
+        "Kurczaka wymieszać z papryką, czosnkiem, pieprzem, solą, sosem sojowym i jajkiem. Dodać obie mąki i wymieszać na gęstą, lepką masę. Odstawić na 10 min.",
+        "Smażyć na oleju na średnim ogniu, nie za dużo naraz, aż będzie złoty i upieczony w środku.",
+        "Wymieszać chilli, sos sojowy, ocet, cukier, miód i skrobię rozprowadzoną w wodzie.",
+        "Na maśle lekko podsmażyć posiekany czosnek, wlać sos i gotować, mieszając, aż zgęstnieje i będzie błyszczący.",
+        "Dodać kurczaka i wymieszać na dużym ogniu. Posypać sezamem i szczypiorkiem."
+      ]
+    },
+    {
+      "id": "r1797021884549",
+      "title": "Aperolowe tiramisu",
+      "intro": "Z Instagrama (maciej.cier). Ilości biszkoptów i Aperolu oszacowane, w poście ich nie ma.",
+      "minutes": null,
+      "servings": null,
+      "ingredients": [
+        [
+          "w1797020287628-0",
+          500
+        ],
+        [
+          "cukier",
+          125
+        ],
+        [
+          "w1797021884548-3",
+          65
+        ],
+        [
+          "w1797015283951-0",
+          4
+        ],
+        [
+          "w1797021884548-5",
+          85
+        ],
+        [
+          "w1797021884548-7",
+          250
+        ],
+        [
+          "w1797021884548-8",
+          100
+        ],
+        [
+          "w1797021884548-9",
+          1
+        ],
+        [
+          "cukier",
+          150
+        ],
+        [
+          "maslo",
+          160
+        ],
+        [
+          "w1797021884548-13",
+          250
+        ],
+        [
+          "w1797021884548-9",
+          3,
+          4
+        ],
+        [
+          "jajko",
+          4
+        ]
+      ],
+      "groups": [
+        {
+          "name": "Masa",
+          "size": 5
+        },
+        {
+          "name": "Warstwy",
+          "size": 3
+        },
+        {
+          "name": "Orange curd",
+          "size": 5
+        }
+      ],
+      "steps": [
+        "Orange curd: cukier, masło, sok i skórkę z pomarańczy (bez białej części) oraz jajka podgrzewać na kąpieli wodnej, aż zgęstnieje (uważać, żeby się nie zwarzył). Schłodzić w lodówce kilka godzin. Można też kupić gotowy.",
+        "Mascarpone, cukier, śmietankę, żółtka i 85 g orange curd wymieszać na jednolitą masę.",
+        "Biszkopty moczyć kilka sekund w Aperolu i układać w naczyniu. Posmarować masą.",
+        "Powtórzyć, żeby były min. 2 warstwy.",
+        "Na wierzch wyłożyć resztę orange curd i rozsmarować. Udekorować skórką lub plastrami pomarańczy i wstawić do lodówki."
+      ]
+    },
+    {
+      "id": "r1797021885453",
+      "title": "Stripsy z kurczaka jak z KFC",
+      "intro": "Z Instagrama (przepeace). Na 3–4 porcje. Przyprawy: po ½ łyżeczki soli, czosnku i papryki, po ¼ łyżeczki pieprzu i oregano, szczypta cynamonu.",
+      "minutes": null,
+      "servings": 4,
+      "ingredients": [
+        [
+          "w1797021879323-17",
+          500
+        ],
+        [
+          "maka",
+          150
+        ],
+        [
+          "w1797021885452-2",
+          25
+        ],
+        [
+          "w1797015280980-4",
+          0.5
+        ],
+        [
+          "w1797015283951-2",
+          0.5
+        ],
+        [
+          "w1797021885452-5",
+          120
+        ],
+        [
+          "w1797021885453-6",
+          2
+        ],
+        [
+          "w1797015294916-6",
+          0
+        ]
+      ],
+      "steps": [
+        "Powoli rozgrzewać olej (ok. ⅗ wysokości garnka). Kurczaka oczyścić i pokroić na mniejsze kawałki.",
+        "W jednej misce wymieszać mąkę, skrobię, sól i proszek, w drugiej maślankę z przyprawami.",
+        "Każdy kawałek zanurzyć w maślance, obtoczyć w mące, mocno ściskając w dłoni. Powtórzyć kilka razy, żeby powstały łuski. Odkładać na kratkę.",
+        "Smażyć partiami w 160°C ok. 8 min, aż się zezłocą. Odsączyć na ręczniku papierowym i przełożyć na kratkę."
+      ]
+    },
+    {
+      "id": "r1797021886345",
+      "title": "Burgery w bułce z airfryera",
+      "intro": "Z Instagrama (gosia.airfryer). Na 4 sztuki.",
+      "minutes": null,
+      "servings": 4,
+      "ingredients": [
+        [
+          "maka",
+          250
+        ],
+        [
+          "w1797015290622-1",
+          100
+        ],
+        [
+          "w1797015309778-9",
+          50
+        ],
+        [
+          "maslo",
+          35
+        ],
+        [
+          "w1797021886344-5",
+          5
+        ],
+        [
+          "w1797015284959-6",
+          2
+        ],
+        [
+          "w1797015280980-4",
+          1
+        ],
+        [
+          "jajko",
+          1
+        ],
+        [
+          "w1797021886344-9",
+          0
+        ],
+        [
+          "w1797021881088-2",
+          400
+        ],
+        [
+          "w1797015284960-13",
+          0
+        ],
+        [
+          "w1797015284960-14",
+          0
+        ],
+        [
+          "w1797021881089-3",
+          1
+        ],
+        [
+          "w1797021881089-4",
+          8
+        ],
+        [
+          "w1797015284959-5",
+          0.5
+        ],
+        [
+          "cebula",
+          0.5
+        ],
+        [
+          "w1797021886345-19",
+          2
+        ],
+        [
+          "w1797021886345-20",
+          1
+        ],
+        [
+          "w1797021879322-8",
+          1
+        ],
+        [
+          "w1797021881089-3",
+          0.5
+        ]
+      ],
+      "groups": [
+        {
+          "name": "Ciasto na bułki",
+          "size": 9
+        },
+        {
+          "name": "Nadzienie",
+          "size": 7
+        },
+        {
+          "name": "Sos",
+          "size": 4
+        }
+      ],
+      "steps": [
+        "Połączyć mąkę, drożdże, cukier i sól. Dodać ciepłe mleko, wodę i jajko, wyrabiać, stopniowo dolewając roztopione masło. Wyrabiać 8–10 min, przykryć i odstawić na ok. 1 h.",
+        "Z wołowiny uformować 4 kotlety po ok. 100 g, doprawić i piec w airfryerze 6–10 min w 180°C.",
+        "Wymieszać majonez, ketchup, musztardę i drobno pokrojonego ogórka.",
+        "Ciasto podzielić na 4 części i rozwałkować na placki. Na środku ułożyć kotlet, ser, pomidor, cebulę, ogórka i sos, zlepić brzegi.",
+        "Ułożyć łączeniem do dołu, posmarować jajkiem, posypać sezamem i piec 15–18 min w 170°C na złoto."
+      ]
+    },
+    {
+      "id": "r1797021887245",
+      "title": "Pieczone serki capri",
+      "intro": "Z Instagrama (prawie.ogarnieta). Przekąska zamiast grilla; serki leżą w solance przez noc.",
+      "minutes": null,
+      "servings": null,
+      "ingredients": [
+        [
+          "w1797021887245-1",
+          2
+        ],
+        [
+          "w1797015309778-9",
+          1000
+        ],
+        [
+          "w1797015309777-3",
+          1
+        ],
+        [
+          "w1797015299199-14",
+          1
+        ],
+        [
+          "w1797020288504-4",
+          1
+        ],
+        [
+          "w1797021879322-10",
+          1
+        ],
+        [
+          "w1797020288504-3",
+          1
+        ]
+      ],
+      "groups": [
+        {
+          "name": "Solanka",
+          "size": 3
+        },
+        {
+          "name": "Przyprawy",
+          "size": 4
+        }
+      ],
+      "steps": [
+        "W litrze wody rozpuścić łyżkę soli (czubatą), włożyć serki i wstawić na noc do lodówki.",
+        "Wyjąć i bardzo dokładnie osuszyć ręcznikiem papierowym.",
+        "Przyprawy wymieszać i gęsto obtoczyć w nich serki z każdej strony.",
+        "Piec w airfryerze 40 min w 60°C, obrócić i piec kolejne 40 min."
+      ]
+    },
+    {
+      "id": "r1797021888123",
+      "title": "McMuffiny w 3 smakach",
+      "intro": "Z Instagrama (zesmakiemnaty). Ilości dodatków są na 1 bułkę każdej wersji; tam, gdzie post ich nie podaje, są oszacowane.",
+      "minutes": null,
+      "servings": null,
+      "ingredients": [
+        [
+          "w1797021888121-1",
+          430
+        ],
+        [
+          "w1797021888121-2",
+          1
+        ],
+        [
+          "w1797021888121-3",
+          1
+        ],
+        [
+          "maka",
+          660
+        ],
+        [
+          "w1797015280980-4",
+          1
+        ],
+        [
+          "w1797021888122-6",
+          0
+        ],
+        [
+          "w1797021888122-8",
+          1
+        ],
+        [
+          "w1797021888122-9",
+          1
+        ],
+        [
+          "jajko",
+          1
+        ],
+        [
+          "w1797021888122-11",
+          2
+        ],
+        [
+          "w1797021888122-8",
+          1
+        ],
+        [
+          "jajko",
+          1
+        ],
+        [
+          "w1797021888122-15",
+          40
+        ],
+        [
+          "w1797021888122-16",
+          1,
+          2
+        ],
+        [
+          "w1797021888123-17",
+          10
+        ],
+        [
+          "w1797015304265-0",
+          30
+        ],
+        [
+          "w1797021888123-20",
+          3
+        ],
+        [
+          "w1797021888123-17",
+          10
+        ],
+        [
+          "w1797015284960-13",
+          0
+        ],
+        [
+          "w1797015284960-14",
+          0
+        ]
+      ],
+      "groups": [
+        {
+          "name": "Bułki",
+          "size": 6
+        },
+        {
+          "name": "Z jajkiem i bekonem",
+          "size": 4
+        },
+        {
+          "name": "Z awokado",
+          "size": 5
+        },
+        {
+          "name": "Z serkiem i rzodkiewką",
+          "size": 5
+        }
+      ],
+      "steps": [
+        "Do ciepłego mleka wsypać drożdże, dodać miód i wymieszać. Dodać mąkę i sól, wyrabiać ok. 10 min.",
+        "Rozwałkować na grubość 2–2,5 cm i wycinać okrągłe bułki. Ułożyć na blasze posypanej kaszą manną, zwilżyć wierzch wodą i posypać kaszą. Odstawić na 40 min.",
+        "Smażyć na suchej patelni pod przykryciem na małym ogniu 6–8 min z każdej strony. Przekroić i krótko podgrzać.",
+        "Pierwszą wersję posmarować masłem i dodać cheddar, jajko sadzone i chrupiący bekon. Drugą: masło, jajko, pomidor, guacamole, rukola. Trzecią: serek, plasterki rzodkiewki, rukola, sól i pieprz."
+      ]
+    },
+    {
+      "id": "r1797021888943",
+      "title": "Drożdżówki bez drożdży z porzeczkami i kruszonką",
+      "intro": "Z Instagrama (jablko_gruszka_i_pietruszka). Twarogowe bułeczki; według autorki sztuka ma ok. 310 kcal. Porzeczki można zastąpić innymi owocami, a odżywkę kaszą manną lub mąką.",
+      "minutes": null,
+      "servings": 4,
+      "ingredients": [
+        [
+          "w1797021888943-1",
+          250
+        ],
+        [
+          "jajko",
+          1
+        ],
+        [
+          "w1797021888943-3",
+          35
+        ],
+        [
+          "maka",
+          100
+        ],
+        [
+          "w1797021888943-5",
+          30
+        ],
+        [
+          "w1797015283951-2",
+          0.5
+        ],
+        [
+          "w1797021888943-7",
+          2
+        ],
+        [
+          "w1797021888943-9",
+          200
+        ],
+        [
+          "w1797015283001-2",
+          5
+        ],
+        [
+          "maslo",
+          30
+        ],
+        [
+          "maka",
+          15
+        ],
+        [
+          "w1797021888943-14",
+          45
+        ]
+      ],
+      "groups": [
+        {
+          "name": "Ciasto",
+          "size": 7
+        },
+        {
+          "name": "Owoce",
+          "size": 2
+        },
+        {
+          "name": "Kruszonka",
+          "size": 3
+        }
+      ],
+      "steps": [
+        "Twaróg i jajko wymieszać dłonią. Dodać sypkie składniki (5 g budyniu zostawić do owoców) i zagnieść ciasto.",
+        "Podzielić na 4 części, uformować kulki i rozpłaszczyć, robiąc na środku wgłębienie.",
+        "Porzeczki wymieszać z 5 g budyniu i nałożyć na ciasto.",
+        "Masło, mąkę i erytrol zagnieść na kruszonkę i posypać bułeczki.",
+        "Piec ok. 30 min w 180°C z termoobiegiem. Po wystudzeniu posypać cukrem pudrem."
       ]
     }
   ],
@@ -6110,6 +7369,886 @@
       "b": 17,
       "t": 45,
       "w": 15
+    },
+    "w1797021874840-0": {
+      "id": "w1797021874840-0",
+      "name": "bajgiel",
+      "unit": "szt.",
+      "dept": "Pieczywo",
+      "g": 90,
+      "kcal": 270,
+      "b": 10,
+      "t": 1.5,
+      "w": 53
+    },
+    "w1797021874840-2": {
+      "id": "w1797021874840-2",
+      "name": "szpinak lub rukola",
+      "unit": "g",
+      "dept": "Warzywa i owoce",
+      "g": 1,
+      "kcal": 24,
+      "b": 2.8,
+      "t": 0.5,
+      "w": 2.5
+    },
+    "w1797021874840-5": {
+      "id": "w1797021874840-5",
+      "name": "mozzarella",
+      "unit": "g",
+      "dept": "Nabiał i jajka",
+      "g": 1,
+      "kcal": 250,
+      "b": 18,
+      "t": 19,
+      "w": 2
+    },
+    "w1797021874841-8": {
+      "id": "w1797021874841-8",
+      "name": "zioła toskańskie",
+      "unit": "łyżeczka",
+      "dept": "Przyprawy i oleje",
+      "g": 1,
+      "kcal": 270,
+      "b": 9,
+      "t": 5,
+      "w": 60
+    },
+    "w1797021874841-9": {
+      "id": "w1797021874841-9",
+      "name": "natka pietruszki",
+      "unit": "łyżka",
+      "dept": "Warzywa i owoce",
+      "g": 4,
+      "kcal": 36,
+      "b": 3,
+      "t": 0.8,
+      "w": 6
+    },
+    "w1797021875713-2": {
+      "id": "w1797021875713-2",
+      "name": "majonez",
+      "unit": "łyżka",
+      "dept": "Przyprawy i oleje",
+      "g": 15,
+      "kcal": 680,
+      "b": 1,
+      "t": 75,
+      "w": 1.5
+    },
+    "w1797021875714-6": {
+      "id": "w1797021875714-6",
+      "name": "bazylia suszona",
+      "unit": "łyżeczka",
+      "dept": "Przyprawy i oleje",
+      "g": 1,
+      "kcal": 230,
+      "b": 23,
+      "t": 4,
+      "w": 48
+    },
+    "w1797021875714-8": {
+      "id": "w1797021875714-8",
+      "name": "ciasto francuskie",
+      "unit": "opakowanie",
+      "dept": "Mrożonki",
+      "g": 275,
+      "kcal": 400,
+      "b": 6,
+      "t": 25,
+      "w": 38
+    },
+    "w1797021875714-9": {
+      "id": "w1797021875714-9",
+      "name": "szynka",
+      "unit": "g",
+      "dept": "Mięso",
+      "g": 1,
+      "kcal": 110,
+      "b": 18,
+      "t": 3.5,
+      "w": 1.5
+    },
+    "w1797021875714-10": {
+      "id": "w1797021875714-10",
+      "name": "szczypiorek",
+      "unit": "łyżka",
+      "dept": "Warzywa i owoce",
+      "g": 4,
+      "kcal": 30,
+      "b": 3.3,
+      "t": 0.7,
+      "w": 4.4
+    },
+    "w1797021877444-2": {
+      "id": "w1797021877444-2",
+      "name": "ser pecorino romano",
+      "unit": "g",
+      "dept": "Nabiał i jajka",
+      "g": 1,
+      "kcal": 390,
+      "b": 32,
+      "t": 27,
+      "w": 3.6
+    },
+    "w1797021877444-3": {
+      "id": "w1797021877444-3",
+      "name": "guanciale",
+      "unit": "g",
+      "dept": "Mięso",
+      "g": 1,
+      "kcal": 650,
+      "b": 9,
+      "t": 69,
+      "w": 0
+    },
+    "w1797021877444-4": {
+      "id": "w1797021877444-4",
+      "name": "makaron spaghetti",
+      "unit": "g",
+      "dept": "Produkty sypkie",
+      "g": 1,
+      "kcal": 355,
+      "b": 12,
+      "t": 1.5,
+      "w": 72
+    },
+    "w1797021877444-5": {
+      "id": "w1797021877444-5",
+      "name": "pieprz czarny (świeżo zmielony)",
+      "unit": "szczypta",
+      "dept": "Przyprawy i oleje",
+      "g": 0.5,
+      "kcal": 250,
+      "b": 10,
+      "t": 3,
+      "w": 64
+    },
+    "w1797021878386-3": {
+      "id": "w1797021878386-3",
+      "name": "kwasek cytrynowy",
+      "unit": "g",
+      "dept": "Produkty sypkie",
+      "g": 1,
+      "kcal": 0,
+      "b": 0,
+      "t": 0,
+      "w": 0
+    },
+    "w1797021879322-3": {
+      "id": "w1797021879322-3",
+      "name": "keczup",
+      "unit": "g",
+      "dept": "Przyprawy i oleje",
+      "g": 1,
+      "kcal": 110,
+      "b": 1.5,
+      "t": 0.2,
+      "w": 25
+    },
+    "w1797021879322-4": {
+      "id": "w1797021879322-4",
+      "name": "koncentrat pomidorowy",
+      "unit": "g",
+      "dept": "Przyprawy i oleje",
+      "g": 1,
+      "kcal": 80,
+      "b": 4.5,
+      "t": 0.5,
+      "w": 15
+    },
+    "w1797021879322-5": {
+      "id": "w1797021879322-5",
+      "name": "miód",
+      "unit": "g",
+      "dept": "Inne",
+      "g": 1,
+      "kcal": 320,
+      "b": 0.3,
+      "t": 0,
+      "w": 80
+    },
+    "w1797021879322-7": {
+      "id": "w1797021879322-7",
+      "name": "sos sojowy",
+      "unit": "łyżeczka",
+      "dept": "Przyprawy i oleje",
+      "g": 6,
+      "kcal": 60,
+      "b": 6,
+      "t": 0,
+      "w": 8
+    },
+    "w1797021879322-8": {
+      "id": "w1797021879322-8",
+      "name": "musztarda",
+      "unit": "łyżeczka",
+      "dept": "Przyprawy i oleje",
+      "g": 6,
+      "kcal": 150,
+      "b": 6,
+      "t": 10,
+      "w": 8
+    },
+    "w1797021879322-9": {
+      "id": "w1797021879322-9",
+      "name": "ocet jabłkowy",
+      "unit": "łyżeczka",
+      "dept": "Przyprawy i oleje",
+      "g": 5,
+      "kcal": 20,
+      "b": 0,
+      "t": 0,
+      "w": 1
+    },
+    "w1797021879322-10": {
+      "id": "w1797021879322-10",
+      "name": "papryka słodka mielona",
+      "unit": "łyżeczka",
+      "dept": "Przyprawy i oleje",
+      "g": 2.5,
+      "kcal": 280,
+      "b": 14,
+      "t": 13,
+      "w": 54
+    },
+    "w1797021879323-11": {
+      "id": "w1797021879323-11",
+      "name": "papryka ostra mielona",
+      "unit": "szczypta",
+      "dept": "Przyprawy i oleje",
+      "g": 0.5,
+      "kcal": 280,
+      "b": 14,
+      "t": 13,
+      "w": 54
+    },
+    "w1797021879323-15": {
+      "id": "w1797021879323-15",
+      "name": "bułka do burgerów",
+      "unit": "szt.",
+      "dept": "Pieczywo",
+      "g": 70,
+      "kcal": 270,
+      "b": 9,
+      "t": 4,
+      "w": 50
+    },
+    "w1797021879323-17": {
+      "id": "w1797021879323-17",
+      "name": "pierś z kurczaka",
+      "unit": "g",
+      "dept": "Mięso",
+      "g": 1,
+      "kcal": 110,
+      "b": 23,
+      "t": 1.5,
+      "w": 0
+    },
+    "w1797021879323-19": {
+      "id": "w1797021879323-19",
+      "name": "jogurt grecki",
+      "unit": "łyżka",
+      "dept": "Nabiał i jajka",
+      "g": 20,
+      "kcal": 120,
+      "b": 4,
+      "t": 10,
+      "w": 4
+    },
+    "w1797021879324-22": {
+      "id": "w1797021879324-22",
+      "name": "mozzarella",
+      "unit": "szklanka",
+      "dept": "Nabiał i jajka",
+      "g": 110,
+      "kcal": 250,
+      "b": 18,
+      "t": 19,
+      "w": 2
+    },
+    "w1797021880199-12": {
+      "id": "w1797021880199-12",
+      "name": "cynamon",
+      "unit": "łyżka",
+      "dept": "Przyprawy i oleje",
+      "g": 8,
+      "kcal": 250,
+      "b": 4,
+      "t": 1,
+      "w": 80
+    },
+    "w1797021881088-2": {
+      "id": "w1797021881088-2",
+      "name": "wołowina mielona",
+      "unit": "g",
+      "dept": "Mięso",
+      "g": 1,
+      "kcal": 250,
+      "b": 18,
+      "t": 20,
+      "w": 0
+    },
+    "w1797021881089-3": {
+      "id": "w1797021881089-3",
+      "name": "ogórki kiszone",
+      "unit": "szt.",
+      "dept": "Warzywa i owoce",
+      "g": 60,
+      "kcal": 12,
+      "b": 0.5,
+      "t": 0.1,
+      "w": 2
+    },
+    "w1797021881089-4": {
+      "id": "w1797021881089-4",
+      "name": "ser topiony w plastrach",
+      "unit": "szt.",
+      "dept": "Nabiał i jajka",
+      "g": 20,
+      "kcal": 290,
+      "b": 14,
+      "t": 23,
+      "w": 5
+    },
+    "w1797021881089-8": {
+      "id": "w1797021881089-8",
+      "name": "cebula",
+      "unit": "g",
+      "dept": "Warzywa i owoce",
+      "g": 1,
+      "kcal": 37,
+      "b": 1.4,
+      "t": 0.3,
+      "w": 7
+    },
+    "w1797021881089-10": {
+      "id": "w1797021881089-10",
+      "name": "ocet balsamiczny",
+      "unit": "łyżka",
+      "dept": "Przyprawy i oleje",
+      "g": 15,
+      "kcal": 88,
+      "b": 0.5,
+      "t": 0,
+      "w": 17
+    },
+    "w1797021881090-21": {
+      "id": "w1797021881090-21",
+      "name": "kurkuma",
+      "unit": "szczypta",
+      "dept": "Przyprawy i oleje",
+      "g": 0.5,
+      "kcal": 310,
+      "b": 10,
+      "t": 3,
+      "w": 65
+    },
+    "w1797021881091-22": {
+      "id": "w1797021881091-22",
+      "name": "papryka wędzona",
+      "unit": "łyżeczka",
+      "dept": "Przyprawy i oleje",
+      "g": 2.5,
+      "kcal": 280,
+      "b": 14,
+      "t": 13,
+      "w": 54
+    },
+    "w1797021881091-26": {
+      "id": "w1797021881091-26",
+      "name": "musztarda",
+      "unit": "łyżka",
+      "dept": "Przyprawy i oleje",
+      "g": 18,
+      "kcal": 150,
+      "b": 6,
+      "t": 10,
+      "w": 8
+    },
+    "w1797021881916-1": {
+      "id": "w1797021881916-1",
+      "name": "woda",
+      "unit": "g",
+      "dept": "Inne",
+      "g": 1,
+      "kcal": 0,
+      "b": 0,
+      "t": 0,
+      "w": 0
+    },
+    "w1797021881916-2": {
+      "id": "w1797021881916-2",
+      "name": "sól",
+      "unit": "g",
+      "dept": "Przyprawy i oleje",
+      "g": 1,
+      "kcal": 0,
+      "b": 0,
+      "t": 0,
+      "w": 0
+    },
+    "w1797021881916-3": {
+      "id": "w1797021881916-3",
+      "name": "cukier",
+      "unit": "szczypta",
+      "dept": "Produkty sypkie",
+      "g": 0.5,
+      "kcal": 400,
+      "b": 0,
+      "t": 0,
+      "w": 100
+    },
+    "w1797021881916-6": {
+      "id": "w1797021881916-6",
+      "name": "oliwki zielone",
+      "unit": "g",
+      "dept": "Inne",
+      "g": 1,
+      "kcal": 145,
+      "b": 1,
+      "t": 15,
+      "w": 4
+    },
+    "w1797021881916-7": {
+      "id": "w1797021881916-7",
+      "name": "rozmaryn świeży",
+      "unit": "g",
+      "dept": "Warzywa i owoce",
+      "g": 1,
+      "kcal": 130,
+      "b": 3,
+      "t": 6,
+      "w": 21
+    },
+    "w1797021881916-8": {
+      "id": "w1797021881916-8",
+      "name": "sól gruboziarnista",
+      "unit": "szczypta",
+      "dept": "Przyprawy i oleje",
+      "g": 0.5,
+      "kcal": 0,
+      "b": 0,
+      "t": 0,
+      "w": 0
+    },
+    "w1797021883619-4": {
+      "id": "w1797021883619-4",
+      "name": "mąka kukurydziana (skrobia)",
+      "unit": "łyżka",
+      "dept": "Produkty sypkie",
+      "g": 10,
+      "kcal": 360,
+      "b": 0.3,
+      "t": 0.1,
+      "w": 88
+    },
+    "w1797021883620-5": {
+      "id": "w1797021883620-5",
+      "name": "pieprz czarny",
+      "unit": "łyżeczka",
+      "dept": "Przyprawy i oleje",
+      "g": 2,
+      "kcal": 250,
+      "b": 10,
+      "t": 3,
+      "w": 64
+    },
+    "w1797021883620-8": {
+      "id": "w1797021883620-8",
+      "name": "papryka słodka",
+      "unit": "łyżeczka",
+      "dept": "Przyprawy i oleje",
+      "g": 2.5,
+      "kcal": 280,
+      "b": 14,
+      "t": 13,
+      "w": 54
+    },
+    "w1797021883620-13": {
+      "id": "w1797021883620-13",
+      "name": "płatki chilli",
+      "unit": "łyżeczka",
+      "dept": "Przyprawy i oleje",
+      "g": 2,
+      "kcal": 280,
+      "b": 14,
+      "t": 13,
+      "w": 50
+    },
+    "w1797021883620-15": {
+      "id": "w1797021883620-15",
+      "name": "ocet",
+      "unit": "łyżeczka",
+      "dept": "Przyprawy i oleje",
+      "g": 5,
+      "kcal": 20,
+      "b": 0,
+      "t": 0,
+      "w": 0
+    },
+    "w1797021883620-16": {
+      "id": "w1797021883620-16",
+      "name": "cukier brązowy",
+      "unit": "łyżka",
+      "dept": "Produkty sypkie",
+      "g": 12,
+      "kcal": 380,
+      "b": 0,
+      "t": 0,
+      "w": 98
+    },
+    "w1797021883621-18": {
+      "id": "w1797021883621-18",
+      "name": "skrobia ziemniaczana",
+      "unit": "łyżka",
+      "dept": "Produkty sypkie",
+      "g": 10,
+      "kcal": 340,
+      "b": 0.1,
+      "t": 0.1,
+      "w": 85
+    },
+    "w1797021884548-3": {
+      "id": "w1797021884548-3",
+      "name": "śmietanka 30%",
+      "unit": "g",
+      "dept": "Nabiał i jajka",
+      "g": 1,
+      "kcal": 290,
+      "b": 2.2,
+      "t": 30,
+      "w": 3.1
+    },
+    "w1797021884548-5": {
+      "id": "w1797021884548-5",
+      "name": "orange curd (krem pomarańczowy)",
+      "unit": "g",
+      "dept": "Inne",
+      "g": 1,
+      "kcal": 330,
+      "b": 3,
+      "t": 18,
+      "w": 40
+    },
+    "w1797021884548-7": {
+      "id": "w1797021884548-7",
+      "name": "biszkopty",
+      "unit": "g",
+      "dept": "Produkty sypkie",
+      "g": 1,
+      "kcal": 390,
+      "b": 8,
+      "t": 4,
+      "w": 80
+    },
+    "w1797021884548-8": {
+      "id": "w1797021884548-8",
+      "name": "Aperol",
+      "unit": "ml",
+      "dept": "Inne",
+      "g": 1,
+      "kcal": 110,
+      "b": 0,
+      "t": 0,
+      "w": 16
+    },
+    "w1797021884548-9": {
+      "id": "w1797021884548-9",
+      "name": "pomarańcze",
+      "unit": "szt.",
+      "dept": "Warzywa i owoce",
+      "g": 200,
+      "kcal": 47,
+      "b": 0.9,
+      "t": 0.1,
+      "w": 12
+    },
+    "w1797021884548-13": {
+      "id": "w1797021884548-13",
+      "name": "sok pomarańczowy",
+      "unit": "ml",
+      "dept": "Inne",
+      "g": 1,
+      "kcal": 45,
+      "b": 0.7,
+      "t": 0.2,
+      "w": 10
+    },
+    "w1797021885452-2": {
+      "id": "w1797021885452-2",
+      "name": "skrobia ziemniaczana",
+      "unit": "g",
+      "dept": "Produkty sypkie",
+      "g": 1,
+      "kcal": 340,
+      "b": 0.1,
+      "t": 0.1,
+      "w": 85
+    },
+    "w1797021885452-5": {
+      "id": "w1797021885452-5",
+      "name": "maślanka",
+      "unit": "ml",
+      "dept": "Nabiał i jajka",
+      "g": 1,
+      "kcal": 37,
+      "b": 3,
+      "t": 0.5,
+      "w": 4.7
+    },
+    "w1797021885453-6": {
+      "id": "w1797021885453-6",
+      "name": "przyprawy: sól, czosnek suszony, papryka słodka, pieprz, oregano, cynamon",
+      "unit": "łyżeczka",
+      "dept": "Przyprawy i oleje",
+      "g": 3,
+      "kcal": 300,
+      "b": 12,
+      "t": 8,
+      "w": 50
+    },
+    "w1797021886344-5": {
+      "id": "w1797021886344-5",
+      "name": "drożdże suche",
+      "unit": "g",
+      "dept": "Produkty sypkie",
+      "g": 1,
+      "kcal": 325,
+      "b": 40,
+      "t": 7.6,
+      "w": 41
+    },
+    "w1797021886344-9": {
+      "id": "w1797021886344-9",
+      "name": "sezam",
+      "unit": "g",
+      "dept": "Produkty sypkie",
+      "g": 1,
+      "kcal": 570,
+      "b": 18,
+      "t": 50,
+      "w": 23
+    },
+    "w1797021886345-19": {
+      "id": "w1797021886345-19",
+      "name": "majonez",
+      "unit": "łyżeczka",
+      "dept": "Przyprawy i oleje",
+      "g": 5,
+      "kcal": 680,
+      "b": 1,
+      "t": 75,
+      "w": 1.5
+    },
+    "w1797021886345-20": {
+      "id": "w1797021886345-20",
+      "name": "keczup",
+      "unit": "łyżeczka",
+      "dept": "Przyprawy i oleje",
+      "g": 6,
+      "kcal": 110,
+      "b": 1.5,
+      "t": 0.2,
+      "w": 25
+    },
+    "w1797021887245-1": {
+      "id": "w1797021887245-1",
+      "name": "ser typu capri (włoski serek twarogowy)",
+      "unit": "szt.",
+      "dept": "Nabiał i jajka",
+      "g": 100,
+      "kcal": 270,
+      "b": 16,
+      "t": 22,
+      "w": 2
+    },
+    "w1797021888121-1": {
+      "id": "w1797021888121-1",
+      "name": "mleko",
+      "unit": "g",
+      "dept": "Nabiał i jajka",
+      "g": 1,
+      "kcal": 50,
+      "b": 3.4,
+      "t": 2,
+      "w": 4.8
+    },
+    "w1797021888121-2": {
+      "id": "w1797021888121-2",
+      "name": "drożdże suche",
+      "unit": "opakowanie",
+      "dept": "Produkty sypkie",
+      "g": 7,
+      "kcal": 325,
+      "b": 40,
+      "t": 7.6,
+      "w": 41
+    },
+    "w1797021888121-3": {
+      "id": "w1797021888121-3",
+      "name": "miód",
+      "unit": "łyżeczka",
+      "dept": "Inne",
+      "g": 7,
+      "kcal": 320,
+      "b": 0.3,
+      "t": 0,
+      "w": 80
+    },
+    "w1797021888122-6": {
+      "id": "w1797021888122-6",
+      "name": "kasza manna (do posypania)",
+      "unit": "g",
+      "dept": "Produkty sypkie",
+      "g": 1,
+      "kcal": 350,
+      "b": 10,
+      "t": 1,
+      "w": 73
+    },
+    "w1797021888122-8": {
+      "id": "w1797021888122-8",
+      "name": "masło",
+      "unit": "łyżeczka",
+      "dept": "Nabiał i jajka",
+      "g": 5,
+      "kcal": 735,
+      "b": 0.7,
+      "t": 82,
+      "w": 0.7
+    },
+    "w1797021888122-9": {
+      "id": "w1797021888122-9",
+      "name": "ser cheddar",
+      "unit": "szt.",
+      "dept": "Nabiał i jajka",
+      "g": 20,
+      "kcal": 400,
+      "b": 25,
+      "t": 33,
+      "w": 1.3
+    },
+    "w1797021888122-11": {
+      "id": "w1797021888122-11",
+      "name": "bekon",
+      "unit": "szt.",
+      "dept": "Mięso",
+      "g": 10,
+      "kcal": 450,
+      "b": 13,
+      "t": 44,
+      "w": 0
+    },
+    "w1797021888122-15": {
+      "id": "w1797021888122-15",
+      "name": "pomidory",
+      "unit": "g",
+      "dept": "Warzywa i owoce",
+      "g": 1,
+      "kcal": 18,
+      "b": 0.9,
+      "t": 0.2,
+      "w": 3.5
+    },
+    "w1797021888122-16": {
+      "id": "w1797021888122-16",
+      "name": "guacamole",
+      "unit": "łyżka",
+      "dept": "Inne",
+      "g": 15,
+      "kcal": 160,
+      "b": 2,
+      "t": 14,
+      "w": 8
+    },
+    "w1797021888123-17": {
+      "id": "w1797021888123-17",
+      "name": "rukola",
+      "unit": "g",
+      "dept": "Warzywa i owoce",
+      "g": 1,
+      "kcal": 25,
+      "b": 2.6,
+      "t": 0.7,
+      "w": 3.7
+    },
+    "w1797021888123-20": {
+      "id": "w1797021888123-20",
+      "name": "rzodkiewki",
+      "unit": "szt.",
+      "dept": "Warzywa i owoce",
+      "g": 15,
+      "kcal": 16,
+      "b": 0.7,
+      "t": 0.1,
+      "w": 3.4
+    },
+    "w1797021888943-1": {
+      "id": "w1797021888943-1",
+      "name": "twaróg chudy",
+      "unit": "g",
+      "dept": "Nabiał i jajka",
+      "g": 1,
+      "kcal": 99,
+      "b": 19.8,
+      "t": 0.5,
+      "w": 3.5
+    },
+    "w1797021888943-3": {
+      "id": "w1797021888943-3",
+      "name": "budyń waniliowy bez cukru",
+      "unit": "g",
+      "dept": "Produkty sypkie",
+      "g": 1,
+      "kcal": 350,
+      "b": 0.5,
+      "t": 0.5,
+      "w": 86
+    },
+    "w1797021888943-5": {
+      "id": "w1797021888943-5",
+      "name": "odżywka białkowa waniliowa",
+      "unit": "g",
+      "dept": "Inne",
+      "g": 1,
+      "kcal": 380,
+      "b": 75,
+      "t": 6,
+      "w": 8
+    },
+    "w1797021888943-7": {
+      "id": "w1797021888943-7",
+      "name": "erytrol",
+      "unit": "łyżka",
+      "dept": "Produkty sypkie",
+      "g": 12,
+      "kcal": 0,
+      "b": 0,
+      "t": 0,
+      "w": 0
+    },
+    "w1797021888943-9": {
+      "id": "w1797021888943-9",
+      "name": "porzeczki czerwone",
+      "unit": "g",
+      "dept": "Warzywa i owoce",
+      "g": 1,
+      "kcal": 56,
+      "b": 1.4,
+      "t": 0.2,
+      "w": 14
+    },
+    "w1797021888943-14": {
+      "id": "w1797021888943-14",
+      "name": "erytrol",
+      "unit": "g",
+      "dept": "Produkty sypkie",
+      "g": 1,
+      "kcal": 0,
+      "b": 0,
+      "t": 0,
+      "w": 0
     }
   },
   "ulubione": []
