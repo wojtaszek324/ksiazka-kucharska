@@ -48,3 +48,17 @@ export const amountLabel = (id, amount, max) => {
   const from = max != null ? `${fmt(round(amount), 2)}–` : ''
   return `${from}${fmt(n, 2)} ${FORMS[unit]?.[rules.select(n)] ?? unit}`
 }
+
+// Przepis przeliczony na inną ilość (np. ½ albo 2×). Porcje i ilości mnożone przez factor.
+export function scaleRecipe(recipe, factor) {
+  if (factor === 1) return recipe
+  return {
+    ...recipe,
+    factor,
+    servings: recipe.servings ? recipe.servings * factor : recipe.servings,
+    ingredients: recipe.ingredients.map(([id, amount, max]) => (max != null ? [id, amount * factor, max * factor] : [id, amount * factor])),
+  }
+}
+
+const PORTIONS = { one: 'porcja', few: 'porcje', many: 'porcji', other: 'porcji' }
+export const portionsLabel = (n) => `${fmt(n, 2)} ${PORTIONS[new Intl.PluralRules('pl').select(n)]}`

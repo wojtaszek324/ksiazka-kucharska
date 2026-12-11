@@ -41,7 +41,7 @@ function Rename({ item, items, label, onRename }) {
   )
 }
 
-export default function Contents({ recipes, categories, list, toggle, restore, removed, justDeleted }) {
+export default function Contents({ recipes, favorites = [], categories, list, toggle, restore, removed, justDeleted }) {
   const [editing, setEditing] = useState(false)
   const { cats, addCat, renameCat, removeCat, moveCat, assign, subs, addSub, renameSub, removeSub, assignSub } = categories
   const gone = removed.find((r) => r.id === justDeleted)
@@ -93,6 +93,13 @@ export default function Contents({ recipes, categories, list, toggle, restore, r
       </p>
 
       {editing && <AddName placeholder="Nowa kategoria" label="Nowa kategoria" items={allNames} onAdd={addCat} />}
+
+      {!editing && favorites.some((id) => recipes.some((r) => r.id === id)) && (
+        <div className="toc-group favorites">
+          <h2>Ulubione</h2>
+          {recipes.filter((r) => favorites.includes(r.id)).map(row)}
+        </div>
+      )}
 
       {cats.map((c, i) => {
         const mine = recipes.filter((r) => r.categoryId === c.id)

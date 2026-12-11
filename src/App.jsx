@@ -28,6 +28,8 @@ export default function App() {
   // Usunięte przepisy: lista id. Przepis znika z książki, ale można go przywrócić.
   const [deleted, setDeleted] = useState(() => load('usuniete', []))
   const [justDeleted, setJustDeleted] = useState(null)
+  // Ulubione przepisy: lista id, pokazywana na górze spisu treści.
+  const [favorites, setFavorites] = useState(() => load('ulubione', []))
   const [saveFailed, setSaveFailed] = useState('')
   // Przepisy użytkownika. Ten sam id co wbudowany = poprawiona wersja wbudowanego.
   const [own, setOwn] = useState(() => load('przepisy', []))
@@ -55,6 +57,7 @@ export default function App() {
   useEffect(() => save('zakupy', storedList), [storedList])
   useEffect(() => save('usuniete', deleted), [deleted])
   useEffect(() => save('przepisy', own), [own])
+  useEffect(() => save('ulubione', favorites), [favorites])
   useEffect(() => { if (view) setJustDeleted(null) }, [view])
 
   const removeRecipe = (id) => {
@@ -75,10 +78,13 @@ export default function App() {
     window.location.hash = `#/przepis/${recipe.id}`
   }
 
-  const toggle = (id) => setList((l) => {
+  const toggleFavorite = (id) => setFavorites((f) => (f.includes(id) ? f.filter((x) => x !== id) : [...f, id]))
+
+  // n: ile porcji (lub razy przepis) dodać; domyślnie tyle, ile w przepisie.
+  const toggle = (id, n) => setList((l) => {
     const next = { ...l }
     if (next[id]) delete next[id]
-    else next[id] = allRecipes.find((r) => r.id === id).servings || 1
+    else next[id] = n ?? (allRecipes.find((r) => r.id === id).servings || 1)
     return next
   })
   const setPortions = (id, n) => setList((l) => ({ ...l, [id]: Math.max(1, n) }))
@@ -88,14 +94,15 @@ export default function App() {
   const edited = view === 'edytuj' && CAN_EDIT && recipes.find((r) => r.id === param)
 
   let screen
-  if (view === 'przepis' && recipes.some((r) => r.id === param)) screen = <Book recipes={recipes} id={param} removeRecipe={removeRecipe} list={list} toggle={toggle} />
+  if (view === 'przepis' && recipes.some((r) => r.id === param)) screen = <Book recipes={recipes} id={param} removeRecipe={removeRecipe} list={list} toggle={toggle}
+    favorite={favorites.includes(param)} toggleFavorite={() => toggleFavorite(param)} />
   else if (view === 'zakupy') screen = <Shopping recipes={recipes} list={list} toggle={toggle} setPortions={setPortions} />
   else if (view === 'kalkulator') screen = <Calculator recipes={recipes} key={param} id={param} />
   else if (view === 'github' && STATIC) screen = <GitHub />
   else if (view === 'dodaj' && CAN_EDIT) screen = <RecipeForm key="nowy" categories={categories} onSave={saveRecipe} />
   else if (edited) screen = <RecipeForm key={param} categories={categories} recipe={edited} onSave={saveRecipe} />
   else screen = (
-    <Contents recipes={recipes} categories={categories} list={list} toggle={toggle} restore={restoreRecipe} justDeleted={justDeleted}
+    <Contents recipes={recipes} favorites={favorites} categories={categories} list={list} toggle={toggle} restore={restoreRecipe} justDeleted={justDeleted}
       removed={!CAN_EDIT ? [] : allRecipes.filter((r) => deleted.includes(r.id))} />
   )
 

@@ -1,5 +1,5 @@
 // Wspólne zasady danych książki: używa ich serwer na laptopie, skrypty i strona na GitHub Pages.
-export const KEYS = ['zakupy', 'usuniete', 'kategorie', 'kategoriePrzepisow', 'podkategorie', 'przypisania', 'przepisy', 'produkty']
+export const KEYS = ['zakupy', 'usuniete', 'kategorie', 'kategoriePrzepisow', 'podkategorie', 'przypisania', 'przepisy', 'produkty', 'ulubione']
 
 export const isPlain = (v) => v !== null && typeof v === 'object' && !Array.isArray(v)
 

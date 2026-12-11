@@ -2,6 +2,9 @@ import { useEffect, useRef, useState } from 'react'
 import { CAN_EDIT } from '../storage.js'
 import { pageOf } from '../data/recipes.js'
 import { LeftContent, RightContent } from '../components/RecipePages.jsx'
+import { fmt, portionsLabel, scaleRecipe } from '../nutrition.js'
+
+const FACTORS = [0.25, 0.5, 0.75, 1, 1.5, 2, 2.5, 3, 4]
 
 const FLIP_MS = 850 // czas obrotu kartki, taki sam jak w styles.css
 
@@ -15,12 +18,13 @@ function Page({ side, recipe, recipes, className = '' }) {
   )
 }
 
-export default function Book({ recipes, id, list, toggle, removeRecipe }) {
+export default function Book({ recipes, id, list, toggle, removeRecipe, favorite, toggleFavorite }) {
   const index = recipes.findIndex((r) => r.id === id)
   const [flip, setFlip] = useState(null) // { to, dir } w trakcie przewracania
   const [mode, setMode] = useState(() => localStorage.getItem('widok') || 'ksiazka')
   const [narrow, setNarrow] = useState(() => matchMedia('(max-width: 820px)').matches)
   const startX = useRef(null)
+  const [factor, setFactor] = useState(1) // przelicznik ilości, np. ½ albo 2×
 
   useEffect(() => localStorage.setItem('widok', mode), [mode])
   useEffect(() => {
@@ -31,7 +35,9 @@ export default function Book({ recipes, id, list, toggle, removeRecipe }) {
   }, [])
 
   const spread = mode === 'ksiazka' && !narrow
-  const recipe = recipes[index]
+  const original = recipes[index]
+  const recipe = scaleRecipe(original, factor)
+  const step = (dir) => setFactor(FACTORS[Math.min(FACTORS.length - 1, Math.max(0, FACTORS.indexOf(factor) + dir))])
 
   const go = (dir) => {
     const to = index + dir
@@ -47,7 +53,7 @@ export default function Book({ recipes, id, list, toggle, removeRecipe }) {
     const t = setTimeout(() => { window.location.hash = `#/przepis/${recipes[flip.to].id}` }, FLIP_MS)
     return () => clearTimeout(t)
   }, [flip])
-  useEffect(() => setFlip(null), [id])
+  useEffect(() => { setFlip(null); setFactor(1) }, [id])
 
   useEffect(() => {
     const onKey = (e) => {
@@ -78,7 +84,8 @@ export default function Book({ recipes, id, list, toggle, removeRecipe }) {
             <button aria-pressed={!spread} onClick={() => setMode('strona')}>Jedna strona</button>
           </div>
           <div className="actions">
-            <button className="btn" aria-pressed={!!list[recipe.id]} onClick={() => toggle(recipe.id)}>
+            <button className="btn" aria-pressed={!!favorite} onClick={toggleFavorite}>{favorite ? '♥ Ulubiony' : '♡ Do ulubionych'}</button>
+            <button className="btn" aria-pressed={!!list[recipe.id]} onClick={() => toggle(recipe.id, (original.servings || 1) * factor)}>
               {list[recipe.id] ? 'Na liście zakupów ✓' : 'Do zakupów'}
             </button>
             <a className="btn" href={`#/kalkulator/${recipe.id}`}>Makro</a>
@@ -86,6 +93,14 @@ export default function Book({ recipes, id, list, toggle, removeRecipe }) {
             {CAN_EDIT && <a className="btn" href={`#/edytuj/${recipe.id}`}>Edytuj</a>}
             {CAN_EDIT && <button className="btn" disabled={!!flip} onClick={() => removeRecipe(recipe.id)}>Usuń</button>}
           </div>
+        </div>
+
+        <div className="scale" role="group" aria-label="Przelicz ilości">
+          <span>Ilość:</span>
+          <button className="btn" onClick={() => step(-1)} disabled={factor === FACTORS[0]} aria-label="Mniej">−</button>
+          <b>{original.servings ? portionsLabel(original.servings * factor) : `×${fmt(factor, 2)}`}</b>
+          <button className="btn" onClick={() => step(1)} disabled={factor === FACTORS.at(-1)} aria-label="Więcej">+</button>
+          {factor !== 1 && <button className="link" onClick={() => setFactor(1)}>jak w przepisie</button>}
         </div>
 
         <div className="reader">

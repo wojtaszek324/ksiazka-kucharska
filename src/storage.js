@@ -8,7 +8,8 @@ import { commitPatch, getToken, readDataFile } from './github.js'
 const CHECK_MS = 5000
 export const STATIC = import.meta.env.MODE === 'strona'
 export const CAN_EDIT = !STATIC || !!getToken()
-const LOCAL_ONLY = ['zakupy']
+// Bez włączonej edycji ulubione zostają tylko w tym urządzeniu, tak jak lista zakupów.
+const LOCAL_ONLY = CAN_EDIT ? ['zakupy'] : ['zakupy', 'ulubione']
 
 let memory = {} // dane strony (tryb GitHub Pages)
 let knownText = '' // ostatnio wczytana wersja danych
