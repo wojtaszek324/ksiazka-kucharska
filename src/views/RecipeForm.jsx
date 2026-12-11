@@ -3,9 +3,19 @@ import { useState } from 'react'
 import { products } from '../data/products.js'
 import { NO_CATEGORY } from '../useCategories.js'
 import { load, save } from '../storage.js'
-import { DEPTS, NUTRIENTS, UNITS, emptyForm, emptyRow, formFromRecipe, recipeFromForm, withName, withUnit } from '../recipeForm.js'
+import { DEPTS, NUTRIENTS, UNITS, emptyForm, emptyRow, formFromRecipe, groupRow, recipeFromForm, withName, withUnit } from '../recipeForm.js'
 
 const LABELS = { g: 'Waga 1 jednostki (g)', kcal: 'kcal / 100 g', b: 'Białko / 100 g', t: 'Tłuszcz / 100 g', w: 'Węgl. / 100 g' }
+
+function GroupRow({ row, onChange, onRemove }) {
+  return (
+    <div className="ing-group-edit">
+      <input value={row.name} placeholder="Nazwa grupy, np. Ciasto" aria-label="Nazwa grupy składników"
+        onChange={(e) => onChange({ ...row, name: e.target.value })} />
+      <button type="button" className="remove" onClick={onRemove} aria-label={`Usuń grupę ${row.name}`}>×</button>
+    </div>
+  )
+}
 
 function IngredientRow({ row, onChange, onRemove }) {
   const set = (patch) => onChange({ ...row, ...patch })
@@ -75,14 +85,20 @@ export default function RecipeForm({ categories, recipe, onSave }) {
           </div>
           <h2>Składniki</h2>
           <p className="lead">Ilość: liczba (np. 2 lub 1,5) albo zakres (np. 6–10). Puste pole oznacza „do smaku”.</p>
-          {form.rows.map((r) => (
-            <IngredientRow key={r.key} row={r}
+          <p className="lead">Grupy, np. „Ciasto” i „Masa serowa”, są nieobowiązkowe. Składniki pod nazwą grupy należą do niej.</p>
+          {form.rows.map((r) => {
+            const Row = r.kind === 'group' ? GroupRow : IngredientRow
+            return <Row key={r.key} row={r}
               onChange={(row) => set({ rows: form.rows.map((x) => (x.key === r.key ? row : x)) })}
               onRemove={() => set({ rows: form.rows.filter((x) => x.key !== r.key) })} />
-          ))}
-          <button type="button" className="btn add" onClick={() => set({ rows: [...form.rows, emptyRow()] })}>+ Dodaj składnik</button>
+          })}
+          <div className="actions">
+            <button type="button" className="btn add" onClick={() => set({ rows: [...form.rows, emptyRow()] })}>+ Dodaj składnik</button>
+            <button type="button" className="btn add" onClick={() => set({ rows: [...form.rows, groupRow(), emptyRow()] })}>+ Dodaj grupę składników</button>
+          </div>
           <h2>Przygotowanie</h2>
           <div className="form"><label className="wide">Każdy krok w nowej linii<textarea rows="8" {...field('steps')} /></label></div>
+          <label className="check"><input type="checkbox" checked={form.numbered} onChange={(e) => set({ numbered: e.target.checked })} /> Numeruj kroki</label>
           {error && <p className="notice" role="alert">{error}</p>}
           <div className="actions end">
             <button className="btn primary">Zapisz przepis</button>

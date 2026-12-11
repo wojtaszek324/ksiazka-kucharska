@@ -27,6 +27,7 @@ for (const i of input.ingredients) {
   if (typeof i.name !== 'string' || !i.name.trim()) stop('składnik bez nazwy.')
   if (!UNITS.includes(i.unit)) stop(`${i.name}: zła jednostka „${i.unit}”. Dostępne: ${UNITS.join(', ')}.`)
   if (i.dept !== undefined && !DEPTS.includes(i.dept)) stop(`${i.name}: zły dział „${i.dept}”. Dostępne: ${DEPTS.join(', ')}.`)
+  if (i.group !== undefined && typeof i.group !== 'string') stop(`${i.name}: group musi być tekstem.`)
   if (i.amountMax != null && !(typeof i.amountMax === 'number' && i.amountMax > (i.amount ?? 0))) stop(`${i.name}: amountMax musi być większe od amount.`)
   for (const k of ['amount', ...NUTRIENTS]) {
     if (i[k] != null && !(typeof i[k] === 'number' && i[k] >= 0)) stop(`${i.name}: pole ${k} musi być liczbą od 0.`)

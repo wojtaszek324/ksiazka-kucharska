@@ -773,7 +773,8 @@
         "4 jajka,",
         "¾ szklanki wody,",
         "½ szklanki oleju."
-      ]
+      ],
+      "numbered": false
     },
     {
       "id": "r1797015291474",
@@ -828,11 +829,11 @@
         ],
         [
           "cukier",
-          400
+          200
         ],
         [
           "maslo",
-          300
+          200
         ],
         [
           "w1797015283001-0",
@@ -844,7 +845,7 @@
         ],
         [
           "w1797015289282-2",
-          5
+          3
         ],
         [
           "w1797015289282-4",
@@ -857,6 +858,18 @@
         [
           "w1797015292114-8",
           300
+        ],
+        [
+          "cukier",
+          100
+        ],
+        [
+          "w1797015289282-2",
+          2
+        ],
+        [
+          "maslo",
+          100
         ],
         [
           "w1797015292114-9",
@@ -873,14 +886,31 @@
         [
           "w1797015283001-3",
           1.5
+        ],
+        [
+          "cukier",
+          100
         ]
       ],
       "steps": [
-        "Ciasto: 50 dkg mąki tortowej, 20 dkg cukru, 20 dkg masła, 10 dkg margaryny, 2 jajka, 3 łyżki miodu i 2 płaskie łyżeczki sody rozpuszczone w 2 łyżkach mleka.",
-        "Z podanych składników wyrobić ciasto i podzielić na dwie części. Blachę wykładamy papierem i rozwałkowujemy.",
+        "Sodę rozpuścić w mleku. Z pozostałych składników ciasta wyrobić ciasto i podzielić na dwie części. Blachę wykładamy papierem i rozwałkowujemy.",
         "Jedną część pieczemy na złoty kolor. Na drugą część surowego ciasta układamy usmażone orzechy.",
-        "Orzechy: 10 dkg cukru, 2 łyżki miodu i 10 dkg masła zagotować i dodać 30 dkg orzechów.",
-        "Krem: z 2 szklanek mleka, 1,5 łyżki mąki tortowej, 1,5 łyżki mąki ziemniaczanej i 10 dkg cukru ugotować budyń i zmiksować z 25 dkg tłuszczu (pół na pół masło i margaryna)."
+        "Orzechy: cukier, miód i masło zagotować i dodać orzechy.",
+        "Krem: z mleka, mąki tortowej, mąki ziemniaczanej i cukru ugotować budyń i zmiksować z tłuszczem."
+      ],
+      "groups": [
+        {
+          "name": "Ciasto",
+          "size": 8
+        },
+        {
+          "name": "Orzechy",
+          "size": 4
+        },
+        {
+          "name": "Krem",
+          "size": 5
+        }
       ]
     },
     {
@@ -941,10 +971,18 @@
         ]
       ],
       "steps": [
-        "Ciasto: mąka, cukier, ½ kostki margaryny, kakao, proszek i mleko.",
-        "Masa serowa: ser, ½ kostki masła, 6–10 jajek, cukier waniliowy, cukier puder i budyń.",
         "Białka oddzielić od żółtek i ubić z nich pianę.",
         "Piec w temp. 220°C."
+      ],
+      "groups": [
+        {
+          "name": "Ciasto",
+          "size": 6
+        },
+        {
+          "name": "Masa serowa",
+          "size": 6
+        }
       ]
     },
     {
@@ -960,11 +998,11 @@
         ],
         [
           "w1797015283001-0",
-          300
+          200
         ],
         [
-          "jajko",
-          6
+          "w1797015283951-0",
+          5
         ],
         [
           "w1797015283951-2",
@@ -979,12 +1017,28 @@
           800
         ],
         [
+          "w1797015283001-0",
+          100
+        ],
+        [
+          "jajko",
+          1
+        ],
+        [
           "w1797015293484-6",
           1
         ],
         [
           "w1797015283951-1",
-          1.5
+          0.75
+        ],
+        [
+          "bialka",
+          5
+        ],
+        [
+          "w1797015283951-1",
+          0.75
         ],
         [
           "w1797015293484-8",
@@ -992,14 +1046,30 @@
         ]
       ],
       "steps": [
-        "Ciasto: 3 szklanki mąki, 1 kostka margaryny, 5 żółtek, 2 łyżeczki proszku, 3 łyżki cukru.",
-        "Masa serowa: 80 dkg sera, ½ kostki roztopionej margaryny, 1 jajko, budyń śmietankowy, ¾ szklanki cukru.",
-        "Piana: 5 białek i ¾ szklanki cukru.",
+        "Margarynę do masy serowej roztopić.",
         "Zagnieść ciasto, ⅓ część dać do zamrażalnika.",
         "Składniki masy serowej zmiksować mikserem.",
         "Białka z cukrem ubić na sztywną masę.",
         "⅔ ciasta wyłożyć na blachę, następnie wyłożyć zrobiony ser, ułożyć brzoskwinie z puszki. Zalać wszystko pianą z białek.",
         "Resztę ciasta zetrzeć na tarce. Piec ok. 1 h w temp. 200°C. Piekarnik najpierw podgrzać."
+      ],
+      "groups": [
+        {
+          "name": "Ciasto",
+          "size": 5
+        },
+        {
+          "name": "Masa serowa",
+          "size": 5
+        },
+        {
+          "name": "Piana",
+          "size": 2
+        },
+        {
+          "name": "Dodatkowo",
+          "size": 1
+        }
       ]
     },
     {
@@ -1019,7 +1089,7 @@
         ],
         [
           "jajko",
-          6
+          2
         ],
         [
           "w1797015283001-0",
@@ -1027,7 +1097,7 @@
         ],
         [
           "w1797015283951-3",
-          3
+          1
         ],
         [
           "w1797015283001-1",
@@ -1050,6 +1120,18 @@
           200
         ],
         [
+          "w1797015283951-3",
+          2
+        ],
+        [
+          "jajko",
+          3
+        ],
+        [
+          "w1797015283951-0",
+          3
+        ],
+        [
           "w1797015294173-10",
           2
         ],
@@ -1062,20 +1144,32 @@
           2
         ],
         [
-          "w1797015289282-2",
-          2
+          "bialka",
+          3
         ],
         [
-          "w1797015283951-0",
-          3
+          "w1797015289282-2",
+          2
         ]
       ],
+      "groups": [
+        {
+          "name": "Ciasto",
+          "size": 7
+        },
+        {
+          "name": "Masa serowa",
+          "size": 9
+        },
+        {
+          "name": "Piana",
+          "size": 2
+        }
+      ],
       "steps": [
-        "Ciasto: 2 szklanki mąki, ½ szklanki cukru, 2 jajka, ½ kostki margaryny, 1 cukier waniliowy, 2 łyżki mleka, 1 proszek do pieczenia.",
         "Zagnieść ciasto i podpiec przez ok. 10 min.",
-        "Masa serowa: 1 kg sera, ½ szklanki oleju, 20 dkg cukru, 2 cukry waniliowe, 3 całe jajka i 3 żółtka, 2 budynie waniliowe, 2 łyżki mąki ziemniaczanej, 2 szklanki mleka.",
-        "Wszystko razem zmiksować, wylać na podpieczone ciasto i piec ok. 40 min.",
-        "Na koniec zalać pianą z białek ubitą z dwiema łyżkami miodu. Piec w temp. 180°C."
+        "Składniki masy serowej razem zmiksować, wylać na podpieczone ciasto i piec ok. 40 min.",
+        "Na koniec zalać pianą z białek ubitą z miodem. Piec w temp. 180°C."
       ]
     },
     {
@@ -1135,13 +1229,22 @@
         ]
       ],
       "steps": [
-        "Nadzienie: 500 ml mleka, 4 łyżeczki cukru, budyń, twaróg i śmietana.",
         "Przygotować ciasto: jajka ubijać, stopniowo dodając sypkie składniki: cukier, sól, sodę.",
         "Wlać mleko i ½ szklanki wody. Wsypać mąkę.",
         "Z porcji ciasta usmażyć naleśniki.",
         "Z 500 ml mleka i cukru ugotować budyń.",
         "Twaróg ugnieść na gładko. Gdy budyń ostygnie, zmiksować z twarogiem i śmietaną.",
         "Naleśniki posmarować nadzieniem i złożyć."
+      ],
+      "groups": [
+        {
+          "name": "Ciasto",
+          "size": 7
+        },
+        {
+          "name": "Nadzienie",
+          "size": 5
+        }
       ]
     },
     {
@@ -1463,7 +1566,7 @@
         ],
         [
           "w1797015299199-8",
-          150
+          75
         ],
         [
           "w1797015284960-12",
@@ -1482,7 +1585,15 @@
           4
         ],
         [
+          "w1797015299199-8",
+          75
+        ],
+        [
           "w1797015299199-13",
+          0
+        ],
+        [
+          "w1797015284960-14",
           0
         ],
         [
@@ -1495,12 +1606,21 @@
         ]
       ],
       "steps": [
-        "Sos: szklanka mleka, 4 łyżki śmietany 18%, 4 jajka, 75 g startego parmezanu, sól himalajska, pieprz, ½ łyżeczki cząbru zielonego, gałka muszkatołowa. Pozostałe 75 g parmezanu do zapiekanki.",
         "Drobno pokroić warzywa, a brokuły podzielić na różyczki. Podsmażyć.",
         "Połączyć z ugotowanym makaronem. Doprawić solą i pieprzem.",
         "Wyłożyć całość do wysmarowanej masłem formy.",
         "Składniki na sos wymieszać i polać zawartość naczynia.",
         "Na wierzchu posypać parmezanem. Piec ok. 35 min w temperaturze 180°C."
+      ],
+      "groups": [
+        {
+          "name": "",
+          "size": 10
+        },
+        {
+          "name": "Sos",
+          "size": 8
+        }
       ]
     },
     {
@@ -1762,7 +1882,7 @@
         ],
         [
           "w1797015280980-7",
-          7
+          3
         ],
         [
           "w1797015303608-6",
@@ -1785,6 +1905,10 @@
           3
         ],
         [
+          "w1797015280980-7",
+          4
+        ],
+        [
           "w1797015286522-3",
           4
         ],
@@ -1802,7 +1926,6 @@
         ]
       ],
       "steps": [
-        "Biszkopt: 4 łyżki cukru, 4 łyżki mąki, 4 jajka, łyżeczka proszku, 3 łyżki zmielonych migdałów. Do masy serowej 3 łyżki cukru.",
         "Składniki na biszkopt wymieszać i wlać do małej tortownicy. Piec ok. 40 min w temp. 180°C.",
         "Galaretki cytrynowe rozpuścić w 200 ml wody.",
         "Ser utrzeć z cukrem i dodać tężejącą galaretkę. Wymieszać.",
@@ -1811,6 +1934,16 @@
         "Galaretki brzoskwiniowe rozpuścić w 150 ml wrzątku i wymieszać z musem. Odstawić.",
         "Gdy obie masy zaczną tężeć, nakładać je na przemian na osuszony biszkopt.",
         "Ozdobić migdałami i brzoskwiniami."
+      ],
+      "groups": [
+        {
+          "name": "",
+          "size": 7
+        },
+        {
+          "name": "Biszkopt",
+          "size": 5
+        }
       ]
     },
     {
@@ -2042,6 +2175,10 @@
           1
         ],
         [
+          "w1797015284960-13",
+          0
+        ],
+        [
           "w1797015284960-14",
           0
         ],
@@ -2051,11 +2188,20 @@
         ]
       ],
       "steps": [
-        "Ciasto: mąka, sól oraz ciepła woda z łyżką masła dodane razem.",
-        "Ciasto lub: ½ kg mąki, 2 żółtka, 2 łyżki oleju, 200 ml ciepłej wody.",
-        "Farsz: 25 dkg sera, 6 ziemniaków, cebula, sól, pieprz, olej.",
+        "Ciasto: mąkę i sól wymieszać, dodać ciepłą wodę z łyżką masła.",
+        "Ciasto można też zrobić z ½ kg mąki, 2 żółtek, 2 łyżek oleju i 200 ml ciepłej wody.",
         "Wszystko mieszasz, wyrabiasz, rozwałkowujesz i nadziewasz farszem. Gotujesz.",
         "Farsz: ziemniaki gotujesz, cebulę dusisz, przeciskasz, ser też i mieszasz."
+      ],
+      "groups": [
+        {
+          "name": "Ciasto",
+          "size": 4
+        },
+        {
+          "name": "Farsz",
+          "size": 6
+        }
       ]
     },
     {
@@ -5049,6 +5195,17 @@
       "b": 2.7,
       "t": 18,
       "w": 3.5
+    },
+    "bialka": {
+      "id": "bialka",
+      "name": "białka",
+      "unit": "szt.",
+      "dept": "Nabiał i jajka",
+      "g": 33,
+      "kcal": 52,
+      "b": 11,
+      "t": 0.2,
+      "w": 0.7
     }
   }
 }

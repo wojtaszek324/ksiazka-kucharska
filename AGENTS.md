@@ -40,6 +40,8 @@ Gdy użytkownik poda zdjęcie lub zrzut ekranu z przepisem (w rozmowie albo w fo
 
 - `category`: istniejąca kategoria (lista w `data-ksiazki/ksiazka.json`) albo `""`. `minutes`: 0, gdy nie podano. `servings`: liczba porcji albo `null`, gdy nie podano.
 - `amount`: 0 oznacza „do smaku”. Zakres (np. „6–10 jajek”): `"amount": 6, "amountMax": 10`. Kilogramy i litry przelicz na g i ml.
+- `group` (nieobowiązkowo): nazwa grupy składników, np. „Ciasto”, „Masa serowa”. Składniki jednej grupy podawaj po kolei.
+- `numbered`: `false`, gdy kroki nie powinny być numerowane (np. same listy). Domyślnie numerowane.
 - `unit`: g, ml, szt., łyżka, łyżeczka, szklanka, ząbek, szczypta, opakowanie.
 - `dept`: Warzywa i owoce, Nabiał i jajka, Mięso, Ryby, Pieczywo, Produkty sypkie, Przyprawy i oleje, Mrożonki, Inne.
 - `name`: mianownik, bez ilości. Najpierw sprawdź `src/data/products.js` i użyj tej samej nazwy i jednostki, jeśli produkt już tam jest; wtedy pozostałe liczby można pominąć.

@@ -6,7 +6,12 @@ import Stepper from '../components/Stepper.jsx'
 
 export default function Calculator({ recipes, id }) {
   const recipe = recipes.find((r) => r.id === id)
-  const [items, setItems] = useState(recipe ? recipe.ingredients.map((it) => [it[0], midAmount(it)]) : []) // zakres 6–10 → 8
+  const [items, setItems] = useState(() => {
+    if (!recipe) return []
+    const sum = new Map() // zakres 6–10 → 8; ten sam produkt z kilku grup sumujemy
+    for (const it of recipe.ingredients) sum.set(it[0], (sum.get(it[0]) || 0) + midAmount(it))
+    return [...sum]
+  })
   const [portions, setPortions] = useState(recipe?.servings || 1)
   const unused = Object.values(products).filter((p) => !items.some(([i]) => i === p.id))
 

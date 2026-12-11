@@ -133,6 +133,14 @@ fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
 .actions.end { margin-top: 2rem; }
 .notice.alert { max-width: 640px; margin: 0 auto; }
 
+.ing-group h3 { margin: 1rem 0 .3rem; font: italic 400 1rem var(--serif); color: var(--soft); }
+.ing-group:first-of-type h3 { margin-top: 0; }
+.steps.plain { list-style: none; padding-left: 0; }
+.steps.plain li { padding-left: 0; }
+.ing-group-edit { display: flex; gap: .4rem; margin: 1.2rem 0 .5rem; }
+.ing-group-edit input { flex: 1; min-width: 0; border: 0; border-bottom: 1px solid var(--line); background: transparent; padding: .3rem 0; font: italic 1.05rem var(--serif); color: var(--brown); }
+.check { display: flex; align-items: center; gap: .6rem; margin-top: .8rem; }
+
 @media (max-width: 820px) {
   input, select, textarea { font-size: 16px !important; } /* mniejsze pola iPhone sam przybliża */
   .ing-main { flex-wrap: wrap; } .ing-name { flex-basis: 100%; }

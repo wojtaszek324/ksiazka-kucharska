@@ -35,6 +35,8 @@ export function parseAmount(s) {
 const amountText = (min, max) => (max != null ? `${text(min)}–${text(max)}` : min ? text(min) : '')
 
 let nextKey = 1
+// Wiersz nagłówka grupy składników, np. „Ciasto”.
+export const groupRow = (name = '') => ({ key: nextKey++, kind: 'group', name })
 export const emptyRow = () => ({ key: nextKey++, name: '', amount: '', unit: 'g', dept: 'Inne', g: '1', kcal: '', b: '', t: '', w: '' })
 
 const fromProduct = (p) => ({
@@ -51,13 +53,30 @@ export function withUnit(row, unit) {
   return p ? { ...row, ...fromProduct(p), name: row.name } : { ...row, unit, g: text(GRAMS[unit]) }
 }
 
-export const emptyForm = (categoryId) => ({ title: '', categoryId, minutes: '', servings: '4', intro: '', rows: [emptyRow()], steps: '' })
+export const emptyForm = (categoryId) => ({ title: '', categoryId, minutes: '', servings: '4', intro: '', rows: [emptyRow()], steps: '', numbered: true })
 
 export const formFromRecipe = (r) => ({
   title: r.title, categoryId: r.categoryId, minutes: text(r.minutes), servings: text(r.servings), intro: r.intro || '',
-  rows: r.ingredients.map(([id, amount, max]) => ({ ...emptyRow(), ...fromProduct(products[id]), amount: amountText(amount, max) })),
+  rows: groupsOf(r).flatMap((g) => [
+    ...(g.name ? [groupRow(g.name)] : []),
+    ...g.items.map(([id, amount, max]) => ({ ...emptyRow(), ...fromProduct(products[id]), amount: amountText(amount, max) })),
+  ]),
   steps: r.steps.join('\n'),
+  numbered: r.numbered !== false,
 })
+
+// Składniki podzielone na grupy: [{ name, items }]. Bez grup: jedna grupa bez nazwy.
+export function groupsOf(r) {
+  if (!r.groups?.length) return [{ name: '', items: r.ingredients }]
+  let start = 0
+  const out = r.groups.map((g) => {
+    const items = r.ingredients.slice(start, start + g.size)
+    start += g.size
+    return { name: g.name, items }
+  })
+  if (start < r.ingredients.length) out.push({ name: '', items: r.ingredients.slice(start) })
+  return out.filter((g) => g.items.length)
+}
 
 // Z danych pliku JSON (patrz scripts/dodaj-przepis.js).
 export function formFromData(data, cats) {
@@ -65,23 +84,26 @@ export function formFromData(data, cats) {
   return {
     title: data.title || '', categoryId: cat?.id || '', minutes: data.minutes ? text(data.minutes) : '',
     servings: data.servings ? text(Math.round(data.servings)) : '', intro: data.intro || '',
-    rows: (data.ingredients || []).map((i) => {
+    rows: (data.ingredients || []).flatMap((i, n, all) => {
+      const header = i.group && i.group !== all[n - 1]?.group ? [groupRow(i.group)] : []
       const unit = UNITS.includes(i.unit) ? i.unit : 'szt.'
       const known = findProduct(i.name, unit)
       const base = known ? fromProduct(known) : {
         name: i.name, unit, dept: DEPTS.includes(i.dept) ? i.dept : 'Inne',
         ...Object.fromEntries(NUTRIENTS.map((k) => [k, text(i[k])])),
       }
-      return { ...emptyRow(), ...base, amount: amountText(i.amount && Math.round(i.amount * 100) / 100, i.amountMax ?? undefined) }
+      return [...header, { ...emptyRow(), ...base, amount: amountText(i.amount && Math.round(i.amount * 100) / 100, i.amountMax ?? undefined) }]
     }),
     steps: (data.steps || []).map((s) => s.replace(/\s*\n\s*/g, ' ')).join('\n'),
+    numbered: data.numbered !== false,
   }
 }
 
 // Zwraca { error } albo { recipe, newProducts } do zapisania.
 export function recipeFromForm(form, id) {
   const title = form.title.trim()
-  const rows = form.rows.filter((r) => r.name.trim())
+  const rows = form.rows.filter((r) => r.kind !== 'group' && r.name.trim())
+  if (form.rows.some((r) => r.kind === 'group' && !r.name.trim())) return { error: 'Nazwij każdą grupę składników albo ją usuń.' }
   const steps = form.steps.split('\n').map((s) => s.trim()).filter(Boolean)
   const servings = toNumber(form.servings)
   const minutes = toNumber(form.minutes)
@@ -96,9 +118,14 @@ export function recipeFromForm(form, id) {
   if (!steps.length) return { error: 'Opisz przygotowanie, co najmniej jeden krok.' }
 
   const newProducts = {}
-  const amounts = new Map()
-  rows.forEach((r, i) => {
+  // Grupy po kolei; w każdej ten sam produkt sumujemy.
+  const groups = [{ name: '', amounts: new Map() }]
+  form.rows.forEach((r, i) => {
+    if (r.kind === 'group') { groups.push({ name: r.name.trim(), amounts: new Map() }); return }
+    if (!r.name.trim()) return
+    const amounts = groups.at(-1).amounts
     const known = findProduct(r.name, r.unit)
+      ?? Object.values(newProducts).find((p) => low(p.name) === low(r.name) && p.unit === r.unit)
     const values = Object.fromEntries(NUTRIENTS.map((k) => [k, toNumber(r[k]) ?? known?.[k] ?? null]))
     const pid = known?.id || `w${Date.now()}-${i}`
     if (!known || known.dept !== r.dept || NUTRIENTS.some((k) => known[k] !== values[k])) {
@@ -108,5 +135,13 @@ export function recipeFromForm(form, id) {
     const t = amounts.get(pid) || { min: 0, max: 0, range: false }
     amounts.set(pid, { min: t.min + a.min, max: t.max + (a.max ?? a.min), range: t.range || a.max != null })
   })
-  return { newProducts, recipe: { id: id || `r${Date.now()}`, title, intro: form.intro.trim(), minutes, servings, ingredients: [...amounts].map(([pid, a]) => (a.range ? [pid, a.min, a.max] : [pid, a.min])), steps } }
+  return { newProducts, recipe: { id: id || `r${Date.now()}`, title, intro: form.intro.trim(), minutes, servings, ...ingredientsOf(groups), steps, ...(form.numbered ? {} : { numbered: false }) } }
+}
+
+// Grupy z formularza -> płaska lista składników i opis grup (tylko gdy są nazwane grupy).
+function ingredientsOf(groups) {
+  const used = groups.filter((g) => g.amounts.size)
+  const ingredients = used.flatMap((g) => [...g.amounts].map(([pid, a]) => (a.range ? [pid, a.min, a.max] : [pid, a.min])))
+  if (!used.some((g) => g.name)) return { ingredients }
+  return { ingredients, groups: used.map((g) => ({ name: g.name, size: g.amounts.size })) }
 }

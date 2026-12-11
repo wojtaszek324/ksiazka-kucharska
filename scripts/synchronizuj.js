@@ -46,12 +46,20 @@ export function synchronize() {
   const behind = Number(git('rev-list', '--count', 'HEAD..origin/main').trim())
   if (!behind) return { behind: 0, conflicts: [] }
   const ahead = Number(git('rev-list', '--count', 'origin/main..HEAD').trim())
-  if (ahead) throw new Error('Na laptopie są niewysłane zmiany w kodzie. Wyślij je (git push) albo zapytaj agenta o pomoc.')
-
-  const { data, conflicts } = merge3(show('HEAD'), readData(), show('origin/main'))
-  // Zmiany telefonu dotyczą tylko danych i strony: przywracamy te pliki i przesuwamy się do wersji z GitHuba.
-  git('checkout', 'HEAD', '--', FILE, 'docs')
-  git('merge', '--ff-only', '--quiet', 'origin/main')
+  const base = show(git('merge-base', 'HEAD', 'origin/main').trim())
+  const { data, conflicts } = merge3(base, readData(), show('origin/main'))
+  if (ahead) {
+    // Niewysłane commity z laptopa: zostawiamy ich zmiany w plikach i ustawiamy się na wersji z GitHuba
+    // (telefon zmienia tylko dane i stronę, więc kod z laptopa zostaje nietknięty).
+    const added = git('diff', '--name-only', '--diff-filter=A', 'origin/main...HEAD').split('\n').filter(Boolean)
+    git('reset', '--mixed', '--quiet', 'origin/main')
+    if (added.length) git('add', '--', ...added) // nowe pliki z tych commitów nie mogą zniknąć z projektu
+    git('checkout', 'origin/main', '--', 'docs')
+  } else {
+    // Zmiany telefonu dotyczą tylko danych i strony: przywracamy te pliki i przesuwamy się do wersji z GitHuba.
+    git('checkout', 'HEAD', '--', FILE, 'docs')
+    git('merge', '--ff-only', '--quiet', 'origin/main')
+  }
   writeData(data)
   return { behind, conflicts }
 }

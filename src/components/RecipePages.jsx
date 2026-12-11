@@ -3,6 +3,7 @@
 import { products } from '../data/products.js'
 import { amountLabel, hasRange, perServing, sumMacros, unknownNutrition } from '../nutrition.js'
 import Macros from './Macros.jsx'
+import { groupsOf } from '../recipeForm.js'
 
 export function LeftContent({ recipe }) {
   return (
@@ -12,11 +13,16 @@ export function LeftContent({ recipe }) {
       {recipe.intro && <p className="intro">{recipe.intro}</p>}
       <p className="meta">{[recipe.minutes && `${recipe.minutes} min`, recipe.servings && `porcje: ${recipe.servings}`].filter(Boolean).join(', ')}</p>
       <h2>Składniki</h2>
-      <ul className="ingredients">
-        {recipe.ingredients.map(([id, amount, max]) => (
-          <li key={id}><span>{amountLabel(id, amount, max)}</span><span>{products[id].name}</span></li>
-        ))}
-      </ul>
+      {groupsOf(recipe).map((g, gi) => (
+        <div key={gi} className="ing-group">
+          {g.name && <h3>{g.name}</h3>}
+          <ul className="ingredients">
+            {g.items.map(([id, amount, max], i) => (
+              <li key={i}><span>{amountLabel(id, amount, max)}</span><span>{products[id].name}</span></li>
+            ))}
+          </ul>
+        </div>
+      ))}
     </>
   )
 }
@@ -26,7 +32,9 @@ export function RightContent({ recipe }) {
   return (
     <>
       <h2>Przygotowanie</h2>
-      <ol className="steps">{recipe.steps.map((s, i) => <li key={i}>{s}</li>)}</ol>
+      {recipe.numbered === false
+        ? <ul className="steps plain">{recipe.steps.map((s, i) => <li key={i}>{s}</li>)}</ul>
+        : <ol className="steps">{recipe.steps.map((s, i) => <li key={i}>{s}</li>)}</ol>}
       <div className="page-foot">
         <h2>{recipe.servings ? 'W jednej porcji' : 'W całym przepisie'}</h2>
         <Macros values={perServing(sumMacros(recipe.ingredients), recipe.servings || 1)} />
