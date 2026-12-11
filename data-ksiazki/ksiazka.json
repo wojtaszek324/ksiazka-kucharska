@@ -1,6 +1,8 @@
 {
   "zakupy": {},
-  "usuniete": [],
+  "usuniete": [
+    "r1797015291474"
+  ],
   "kategorie": [
     {
       "id": "Śniadania",
@@ -727,7 +729,7 @@
     {
       "id": "r1797015290622",
       "title": "Gofry",
-      "intro": "",
+      "intro": "Dwie wersje. Składniki pierwszej są na liście, drugiej poniżej. W zeszycie nie ma opisu przygotowania.",
       "minutes": null,
       "servings": null,
       "ingredients": [
@@ -761,7 +763,7 @@
         ]
       ],
       "steps": [
-        "W zeszycie nie ma opisu przygotowania."
+        "Druga wersja: 3 szklanki mąki, 1 łyżeczka proszku do pieczenia, ¼ łyżeczki sody, ½ szklanki cukru, 4 jajka, ¾ szklanki wody, ½ szklanki oleju."
       ]
     },
     {
