@@ -8,10 +8,14 @@ export function macrosOf(id, amount) {
   return Object.fromEntries(KEYS.map((k) => [k, ((p[k] ?? 0) * grams) / 100]))
 }
 
+// Składnik: [id, ilość] albo [id, od, do] dla zakresu typu 6–10. Do liczenia bierzemy środek zakresu.
+export const midAmount = ([, amount, max]) => (max != null ? (amount + max) / 2 : amount)
+export const hasRange = (items) => items.some((it) => it[2] != null)
+
 export function sumMacros(items) {
   const total = { kcal: 0, b: 0, t: 0, w: 0 }
-  for (const [id, amount] of items) {
-    const m = macrosOf(id, amount)
+  for (const it of items) {
+    const m = macrosOf(it[0], midAmount(it))
     for (const k of KEYS) total[k] += m[k]
   }
   return total
@@ -19,7 +23,7 @@ export function sumMacros(items) {
 
 // Nazwy składników, dla których nie znamy wartości odżywczych.
 export const unknownNutrition = (items) => items
-  .filter(([id, amount]) => amount > 0 && ['g', ...KEYS].some((k) => products[id][k] == null))
+  .filter(([id, amount, max]) => (amount > 0 || max > 0) && ['g', ...KEYS].some((k) => products[id][k] == null))
   .map(([id]) => products[id].name)
 
 export const perServing = (total, n) => Object.fromEntries(KEYS.map((k) => [k, total[k] / n]))
@@ -36,9 +40,11 @@ const FORMS = {
   'łyżeczka': { one: 'łyżeczka', few: 'łyżeczki', many: 'łyżeczek', other: 'łyżeczki' },
 }
 const rules = new Intl.PluralRules('pl')
-export const amountLabel = (id, amount) => {
-  if (!amount) return 'do smaku'
+const round = (n) => Math.round(n * 10) / 10
+export const amountLabel = (id, amount, max) => {
+  if (!amount && !max) return 'do smaku'
   const { unit } = products[id]
-  const n = Math.round(amount * 10) / 10
-  return `${fmt(n, 1)} ${FORMS[unit]?.[rules.select(n)] ?? unit}`
+  const n = round(max ?? amount)
+  const from = max != null ? `${fmt(round(amount), 1)}–` : ''
+  return `${from}${fmt(n, 1)} ${FORMS[unit]?.[rules.select(n)] ?? unit}`
 }

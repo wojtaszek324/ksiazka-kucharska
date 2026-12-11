@@ -303,7 +303,7 @@
     {
       "id": "r1797015284960",
       "title": "Barszcz ukraiński (oryginalny)",
-      "intro": "Buraki surowe, starte. Seler starty. Pomidory obrane. Kapustka mała, posiekana (pół główki). Ocet: 2–3 łyżki.",
+      "intro": "Buraki surowe, starte. Seler starty. Pomidory obrane. Kapustka mała, posiekana (pół główki).",
       "minutes": null,
       "servings": null,
       "ingredients": [
@@ -337,7 +337,8 @@
         ],
         [
           "w1797015284959-7",
-          2.5
+          2,
+          3
         ],
         [
           "w1797015284959-8",
@@ -922,7 +923,8 @@
         ],
         [
           "jajko",
-          8
+          6,
+          10
         ],
         [
           "w1797015283951-3",
@@ -1593,7 +1595,7 @@
     {
       "id": "r1797015301536",
       "title": "Biszkoptowe naleśniki",
-      "intro": "Jabłka: 2–3.",
+      "intro": "",
       "minutes": null,
       "servings": null,
       "ingredients": [
@@ -1627,7 +1629,8 @@
         ],
         [
           "w1797015301536-7",
-          2.5
+          2,
+          3
         ]
       ],
       "steps": [
@@ -1691,7 +1694,7 @@
     {
       "id": "r1797015303608",
       "title": "Penne na ostro",
-      "intro": "Pomidory suszone: 10–15.",
+      "intro": "",
       "minutes": null,
       "servings": null,
       "ingredients": [
@@ -1725,7 +1728,8 @@
         ],
         [
           "w1797015296345-2",
-          12
+          10,
+          15
         ],
         [
           "w1797015284960-13",
@@ -2148,7 +2152,7 @@
     {
       "id": "r1797015309778",
       "title": "Buraki do słoików",
-      "intro": "Cebule średnie. Liście laurowe: 3–6.",
+      "intro": "Cebule średnie.",
       "minutes": null,
       "servings": null,
       "ingredients": [
@@ -2174,7 +2178,8 @@
         ],
         [
           "w1797015309778-5",
-          4
+          3,
+          6
         ],
         [
           "w1797015309778-6",

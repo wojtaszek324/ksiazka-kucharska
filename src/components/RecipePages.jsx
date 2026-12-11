@@ -1,7 +1,7 @@
 // Treść przepisu: lewa strona (składniki) i prawa strona (przygotowanie).
 // Ten sam kod służy do książki, widoku jednej strony i wydruku.
 import { products } from '../data/products.js'
-import { amountLabel, perServing, sumMacros, unknownNutrition } from '../nutrition.js'
+import { amountLabel, hasRange, perServing, sumMacros, unknownNutrition } from '../nutrition.js'
 import Macros from './Macros.jsx'
 
 export function LeftContent({ recipe }) {
@@ -13,8 +13,8 @@ export function LeftContent({ recipe }) {
       <p className="meta">{[recipe.minutes && `${recipe.minutes} min`, recipe.servings && `porcje: ${recipe.servings}`].filter(Boolean).join(', ')}</p>
       <h2>Składniki</h2>
       <ul className="ingredients">
-        {recipe.ingredients.map(([id, amount]) => (
-          <li key={id}><span>{amountLabel(id, amount)}</span><span>{products[id].name}</span></li>
+        {recipe.ingredients.map(([id, amount, max]) => (
+          <li key={id}><span>{amountLabel(id, amount, max)}</span><span>{products[id].name}</span></li>
         ))}
       </ul>
     </>
@@ -30,6 +30,7 @@ export function RightContent({ recipe }) {
       <div className="page-foot">
         <h2>{recipe.servings ? 'W jednej porcji' : 'W całym przepisie'}</h2>
         <Macros values={perServing(sumMacros(recipe.ingredients), recipe.servings || 1)} />
+        {hasRange(recipe.ingredients) && <p className="hint left">Przy ilościach typu 6–10 liczona jest wartość środkowa.</p>}
         {unknown.length > 0 && <p className="hint left">Bez danych o: {unknown.join(', ')}.</p>}
       </div>
     </>

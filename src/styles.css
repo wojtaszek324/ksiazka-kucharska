@@ -125,7 +125,7 @@ td input { width: 5.5rem; margin-right: .4rem; }
 fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
 .ing { margin-bottom: .7rem; }
 .ing-main { display: flex; gap: .4rem; } .ing input { border: 1px solid var(--line); background: var(--paper); border-radius: 4px; padding: .4rem .6rem; min-width: 0; }
-.ing-name { flex: 1; } .ing-amount { width: 5rem; flex: none; } .ing-main select { width: 8rem; flex: none; }
+.ing-name { flex: 1; } .ing-amount { width: 6.5rem; flex: none; } .ing-main select { width: 8rem; flex: none; }
 .ing summary { color: var(--soft); font-size: .9rem; cursor: pointer; padding: .2rem 0; }
 .form.small { grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: .6rem; font-size: .9rem; padding: .3rem 0 .6rem; align-items: end; }
 .form.small input, .form.small select { width: 100%; }

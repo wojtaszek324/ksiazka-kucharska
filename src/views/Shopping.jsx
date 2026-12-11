@@ -12,8 +12,11 @@ export default function Shopping({ recipes, list, toggle, setPortions }) {
   // Sumowanie tych samych produktów ze wszystkich dań.
   const totals = {}
   for (const r of chosen)
-    for (const [id, amount] of r.ingredients)
-      totals[id] = (totals[id] || 0) + (amount * list[r.id]) / (r.servings || 1)
+    for (const [id, amount, max] of r.ingredients) {
+      const k = list[r.id] / (r.servings || 1)
+      const t = totals[id] || { min: 0, max: 0, range: false }
+      totals[id] = { min: t.min + amount * k, max: t.max + (max ?? amount) * k, range: t.range || max != null }
+    }
   const ids = Object.keys(totals)
   const depts = [...new Set(ids.map((id) => products[id].dept))].sort((a, b) => a.localeCompare(b, 'pl'))
 
@@ -40,7 +43,7 @@ export default function Shopping({ recipes, list, toggle, setPortions }) {
                 {ids.filter((id) => products[id].dept === d).map((id) => (
                   <label key={id} className={`buy ${bought[id] ? 'done' : ''}`}>
                     <input type="checkbox" checked={!!bought[id]} onChange={() => setBought((b) => ({ ...b, [id]: !b[id] }))} />
-                    <span>{products[id].name}</span><span>{amountLabel(id, totals[id])}</span>
+                    <span>{products[id].name}</span><span>{amountLabel(id, totals[id].min, totals[id].range ? totals[id].max : undefined)}</span>
                   </label>
                 ))}
               </div>

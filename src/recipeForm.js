@@ -20,6 +20,20 @@ export function toNumber(s) {
   return Number.isFinite(n) && n >= 0 ? n : NaN
 }
 
+// Ilość: '' -> brak (do smaku), '2' -> { min: 2 }, '6-10' lub '6–10' -> { min: 6, max: 10 }, błąd -> null
+export function parseAmount(s) {
+  const t = String(s ?? '').trim()
+  if (!t) return { min: 0 }
+  const range = /^(.+?)\s*[-–—]\s*(.+)$/.exec(t)
+  if (range) {
+    const [min, max] = [toNumber(range[1]), toNumber(range[2])]
+    return Number.isFinite(min) && Number.isFinite(max) && max > min ? { min, max } : null
+  }
+  const n = toNumber(t)
+  return Number.isFinite(n) ? { min: n } : null
+}
+const amountText = (min, max) => (max != null ? `${text(min)}–${text(max)}` : min ? text(min) : '')
+
 let nextKey = 1
 export const emptyRow = () => ({ key: nextKey++, name: '', amount: '', unit: 'g', dept: 'Inne', g: '1', kcal: '', b: '', t: '', w: '' })
 
@@ -41,7 +55,7 @@ export const emptyForm = (categoryId) => ({ title: '', categoryId, minutes: '', 
 
 export const formFromRecipe = (r) => ({
   title: r.title, categoryId: r.categoryId, minutes: text(r.minutes), servings: text(r.servings), intro: r.intro || '',
-  rows: r.ingredients.map(([id, amount]) => ({ ...emptyRow(), ...fromProduct(products[id]), amount: amount ? text(amount) : '' })),
+  rows: r.ingredients.map(([id, amount, max]) => ({ ...emptyRow(), ...fromProduct(products[id]), amount: amountText(amount, max) })),
   steps: r.steps.join('\n'),
 })
 
@@ -58,7 +72,7 @@ export function formFromData(data, cats) {
         name: i.name, unit, dept: DEPTS.includes(i.dept) ? i.dept : 'Inne',
         ...Object.fromEntries(NUTRIENTS.map((k) => [k, text(i[k])])),
       }
-      return { ...emptyRow(), ...base, amount: i.amount ? text(Math.round(i.amount * 100) / 100) : '' }
+      return { ...emptyRow(), ...base, amount: amountText(i.amount && Math.round(i.amount * 100) / 100, i.amountMax ?? undefined) }
     }),
     steps: (data.steps || []).map((s) => s.replace(/\s*\n\s*/g, ' ')).join('\n'),
   }
@@ -76,7 +90,7 @@ export function recipeFromForm(form, id) {
   if (Number.isNaN(minutes)) return { error: 'Czas podaj w minutach, na przykład 45.' }
   if (!rows.length) return { error: 'Dodaj co najmniej jeden składnik.' }
   for (const r of rows) {
-    if (Number.isNaN(toNumber(r.amount))) return { error: `Popraw ilość: ${r.name}.` }
+    if (!parseAmount(r.amount)) return { error: `Popraw ilość: ${r.name}. Wpisz liczbę, np. 2 lub 1,5, albo zakres, np. 6–10.` }
     if (NUTRIENTS.some((k) => Number.isNaN(toNumber(r[k])))) return { error: `Popraw wartości odżywcze: ${r.name}.` }
   }
   if (!steps.length) return { error: 'Opisz przygotowanie, co najmniej jeden krok.' }
@@ -90,7 +104,9 @@ export function recipeFromForm(form, id) {
     if (!known || known.dept !== r.dept || NUTRIENTS.some((k) => known[k] !== values[k])) {
       newProducts[pid] = { id: pid, name: known?.name || r.name.trim(), unit: r.unit, dept: r.dept, ...values }
     }
-    amounts.set(pid, (amounts.get(pid) || 0) + (toNumber(r.amount) || 0))
+    const a = parseAmount(r.amount)
+    const t = amounts.get(pid) || { min: 0, max: 0, range: false }
+    amounts.set(pid, { min: t.min + a.min, max: t.max + (a.max ?? a.min), range: t.range || a.max != null })
   })
-  return { newProducts, recipe: { id: id || `r${Date.now()}`, title, intro: form.intro.trim(), minutes, servings, ingredients: [...amounts], steps } }
+  return { newProducts, recipe: { id: id || `r${Date.now()}`, title, intro: form.intro.trim(), minutes, servings, ingredients: [...amounts].map(([pid, a]) => (a.range ? [pid, a.min, a.max] : [pid, a.min])), steps } }
 }

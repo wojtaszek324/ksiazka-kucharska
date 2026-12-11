@@ -14,7 +14,7 @@ function IngredientRow({ row, onChange, onRemove }) {
       <div className="ing-main">
         <input className="ing-name" list="produkty" value={row.name} placeholder="Składnik" aria-label="Składnik"
           onChange={(e) => onChange(withName(row, e.target.value))} />
-        <input className="ing-amount" inputMode="decimal" value={row.amount} placeholder="Ilość" aria-label="Ilość"
+        <input className="ing-amount" value={row.amount} placeholder="Ilość" aria-label="Ilość"
           onChange={(e) => set({ amount: e.target.value })} />
         <select value={row.unit} aria-label="Jednostka" onChange={(e) => onChange(withUnit(row, e.target.value))}>
           {[...new Set([...UNITS, row.unit])].map((u) => <option key={u}>{u}</option>)}
@@ -74,7 +74,7 @@ export default function RecipeForm({ categories, recipe, onSave }) {
             <label className="wide">Krótki opis (nieobowiązkowo)<input {...field('intro')} maxLength={300} /></label>
           </div>
           <h2>Składniki</h2>
-          <p className="lead">Puste pole ilości oznacza „do smaku”.</p>
+          <p className="lead">Ilość: liczba (np. 2 lub 1,5) albo zakres (np. 6–10). Puste pole oznacza „do smaku”.</p>
           {form.rows.map((r) => (
             <IngredientRow key={r.key} row={r}
               onChange={(row) => set({ rows: form.rows.map((x) => (x.key === r.key ? row : x)) })}

@@ -1,12 +1,12 @@
 import { useState } from 'react'
 import { products } from '../data/products.js'
-import { fmt, macrosOf, perServing, sumMacros, unknownNutrition } from '../nutrition.js'
+import { fmt, macrosOf, midAmount, perServing, sumMacros, unknownNutrition } from '../nutrition.js'
 import Macros from '../components/Macros.jsx'
 import Stepper from '../components/Stepper.jsx'
 
 export default function Calculator({ recipes, id }) {
   const recipe = recipes.find((r) => r.id === id)
-  const [items, setItems] = useState(recipe ? recipe.ingredients : [])
+  const [items, setItems] = useState(recipe ? recipe.ingredients.map((it) => [it[0], midAmount(it)]) : []) // zakres 6–10 → 8
   const [portions, setPortions] = useState(recipe?.servings || 1)
   const unused = Object.values(products).filter((p) => !items.some(([i]) => i === p.id))
 
