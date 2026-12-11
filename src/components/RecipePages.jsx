@@ -37,7 +37,9 @@ export function RightContent({ recipe }) {
         : <ol className="steps">{recipe.steps.map((s, i) => <li key={i}>{s}</li>)}</ol>}
       <div className="page-foot">
         <h2>{recipe.servings ? 'W jednej porcji' : 'W całym przepisie'}</h2>
-        <Macros values={perServing(sumMacros(recipe.ingredients), recipe.servings || 1)} />
+        {recipe.ingredients.some(([, amount, max]) => amount > 0 || max > 0)
+          ? <Macros values={perServing(sumMacros(recipe.ingredients), recipe.servings || 1)} />
+          : <p className="hint left">Przepis nie podaje ilości, więc nie da się policzyć kalorii.</p>}
         {hasRange(recipe.ingredients) && <p className="hint left">Przy ilościach typu 6–10 liczona jest wartość środkowa.</p>}
         {unknown.length > 0 && <p className="hint left">Bez danych o: {unknown.join(', ')}.</p>}
       </div>

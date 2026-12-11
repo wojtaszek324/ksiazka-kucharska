@@ -99,7 +99,9 @@
     "r1797015318714": "Dodatki i polewy",
     "r1797015319355": "Dodatki i polewy",
     "r1797015320068": "Ryby",
-    "r1797015326292": "Desery"
+    "r1797015326292": "Desery",
+    "r1797019949853": "Przetwory",
+    "r1797019950647": "Dania główne"
   },
   "podkategorie": [],
   "przypisania": {
@@ -3171,6 +3173,114 @@
         "Wierzchy posypać posiekaną czekoladą.",
         "Gorące gruszki można serwować wraz z gałkami lodów, np. waniliowych czy śmietankowych."
       ]
+    },
+    {
+      "id": "r1797019949853",
+      "title": "Suszone pomidory w oleju",
+      "intro": "Na 2 słoiki po 500–600 ml. Na podstawie przepisu z aniagotuje.pl.",
+      "minutes": 360,
+      "servings": null,
+      "ingredients": [
+        [
+          "w1797019949853-1",
+          2000
+        ],
+        [
+          "w1797019949853-3",
+          3
+        ],
+        [
+          "w1797019949853-4",
+          2
+        ],
+        [
+          "w1797015280980-4",
+          1
+        ],
+        [
+          "czosnek",
+          0
+        ],
+        [
+          "w1797019949853-7",
+          0
+        ],
+        [
+          "w1797015297078-9",
+          0
+        ],
+        [
+          "w1797019949853-9",
+          2
+        ],
+        [
+          "w1797015297078-7",
+          0
+        ]
+      ],
+      "groups": [
+        {
+          "name": "Pomidory",
+          "size": 1
+        },
+        {
+          "name": "Do słoików",
+          "size": 8
+        }
+      ],
+      "steps": [
+        "Pomidory umyć, osuszyć, usunąć szypułki i przekroić wzdłuż na pół.",
+        "Ułożyć z odstępami na blasze. Suszyć ok. 5 h w 80°C z termoobiegiem (bez termoobiegu 85–90°C), przy lekko uchylonych drzwiczkach. Nie mogą ściemnieć ani się przypalić.",
+        "Gotowe są pomarszczone i elastyczne, bez wody w środku. Z 2 kg świeżych wychodzi ok. 250 g suszonych.",
+        "Pomidory podzielić na dwie miski, do każdej dodać pół łyżeczki soli i łyżkę octu. Do jednej dodać rozmaryn, czosnek i chilli, do drugiej kapary i oregano.",
+        "Wymieszać i przełożyć do wyparzonych słoików, najmniej do ⅔ wysokości.",
+        "Olej mocno podgrzać, ale nie gotować. Zalać pomidory z zapasem i od razu zakręcić. Słoiki zassą się po ok. dobie.",
+        "Jeść najwcześniej po tygodniu. Przechowywać w chłodnym, ciemnym miejscu."
+      ]
+    },
+    {
+      "id": "r1797019950647",
+      "title": "Tortilla z jajkiem, kurczakiem i awokado",
+      "intro": "Pomysł na lunch w mniej niż 30 minut, z Instagrama (paula.singele). Post podaje same składniki, bez ilości i bez opisu przygotowania.",
+      "minutes": 30,
+      "servings": null,
+      "ingredients": [
+        [
+          "w1797019950645-0",
+          0
+        ],
+        [
+          "jajko",
+          0
+        ],
+        [
+          "w1797019950646-2",
+          0
+        ],
+        [
+          "w1797019950646-3",
+          0
+        ],
+        [
+          "w1797019950646-4",
+          0
+        ],
+        [
+          "w1797019950647-5",
+          0
+        ],
+        [
+          "w1797019950647-6",
+          0
+        ],
+        [
+          "w1797019950647-7",
+          0
+        ]
+      ],
+      "steps": [
+        "W poście nie ma opisu przygotowania. Na filmie: tortilla z warstwą jajka, sałatą i kurczakiem, złożona na pół."
+      ]
     }
   ],
   "produkty": {
@@ -5274,6 +5384,138 @@
       "b": 2.7,
       "t": 18,
       "w": 3.5
+    },
+    "w1797019949853-1": {
+      "id": "w1797019949853-1",
+      "name": "pomidory mięsiste (np. San Marzano)",
+      "unit": "g",
+      "dept": "Warzywa i owoce",
+      "g": 1,
+      "kcal": 18,
+      "b": 0.9,
+      "t": 0.2,
+      "w": 3.5
+    },
+    "w1797019949853-3": {
+      "id": "w1797019949853-3",
+      "name": "olej rzepakowy lub oliwa",
+      "unit": "szklanka",
+      "dept": "Przyprawy i oleje",
+      "g": 220,
+      "kcal": 884,
+      "b": 0,
+      "t": 100,
+      "w": 0
+    },
+    "w1797019949853-4": {
+      "id": "w1797019949853-4",
+      "name": "ocet spirytusowy 10%",
+      "unit": "łyżka",
+      "dept": "Przyprawy i oleje",
+      "g": 15,
+      "kcal": 20,
+      "b": 0,
+      "t": 0,
+      "w": 0
+    },
+    "w1797019949853-7": {
+      "id": "w1797019949853-7",
+      "name": "rozmaryn",
+      "unit": "szczypta",
+      "dept": "Przyprawy i oleje",
+      "g": 0.5,
+      "kcal": 330,
+      "b": 5,
+      "t": 15,
+      "w": 64
+    },
+    "w1797019949853-9": {
+      "id": "w1797019949853-9",
+      "name": "kapary",
+      "unit": "łyżka",
+      "dept": "Inne",
+      "g": 10,
+      "kcal": 23,
+      "b": 2.4,
+      "t": 0.9,
+      "w": 4.9
+    },
+    "w1797019950645-0": {
+      "id": "w1797019950645-0",
+      "name": "tortilla",
+      "unit": "szt.",
+      "dept": "Pieczywo",
+      "g": 60,
+      "kcal": 300,
+      "b": 8,
+      "t": 7,
+      "w": 50
+    },
+    "w1797019950646-2": {
+      "id": "w1797019950646-2",
+      "name": "serek kremowy",
+      "unit": "g",
+      "dept": "Nabiał i jajka",
+      "g": 1,
+      "kcal": 250,
+      "b": 6,
+      "t": 24,
+      "w": 3
+    },
+    "w1797019950646-3": {
+      "id": "w1797019950646-3",
+      "name": "ser żółty",
+      "unit": "g",
+      "dept": "Nabiał i jajka",
+      "g": 1,
+      "kcal": 350,
+      "b": 25,
+      "t": 27,
+      "w": 1
+    },
+    "w1797019950646-4": {
+      "id": "w1797019950646-4",
+      "name": "awokado",
+      "unit": "szt.",
+      "dept": "Warzywa i owoce",
+      "g": 150,
+      "kcal": 160,
+      "b": 2,
+      "t": 15,
+      "w": 9
+    },
+    "w1797019950647-5": {
+      "id": "w1797019950647-5",
+      "name": "pomidorki koktajlowe",
+      "unit": "g",
+      "dept": "Warzywa i owoce",
+      "g": 1,
+      "kcal": 18,
+      "b": 0.9,
+      "t": 0.2,
+      "w": 3.5
+    },
+    "w1797019950647-6": {
+      "id": "w1797019950647-6",
+      "name": "sałata",
+      "unit": "g",
+      "dept": "Warzywa i owoce",
+      "g": 1,
+      "kcal": 15,
+      "b": 1.4,
+      "t": 0.2,
+      "w": 2.9
+    },
+    "w1797019950647-7": {
+      "id": "w1797019950647-7",
+      "name": "kurczak (filet)",
+      "unit": "g",
+      "dept": "Mięso",
+      "g": 1,
+      "kcal": 110,
+      "b": 23,
+      "t": 1.5,
+      "w": 0
     }
   }
 }
