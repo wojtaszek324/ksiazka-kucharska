@@ -100,7 +100,13 @@
     "r1797015320068": "Ryby",
     "r1797015326292": "Desery"
   },
-  "podkategorie": [],
+  "podkategorie": [
+    {
+      "id": "p1797019106726",
+      "category": "Przetwory",
+      "name": "xd"
+    }
+  ],
   "przypisania": {},
   "przepisy": [
     {
