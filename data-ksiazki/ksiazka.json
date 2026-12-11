@@ -1224,17 +1224,9 @@
           300
         ],
         [
-          "w1797015284960-11",
+          "w1797018827130-13",
           2
         ]
-      ],
-      "steps": [
-        "Przygotować ciasto: jajka ubijać, stopniowo dodając sypkie składniki: cukier, sól, sodę.",
-        "Wlać mleko i ½ szklanki wody. Wsypać mąkę.",
-        "Z porcji ciasta usmażyć naleśniki.",
-        "Z 500 ml mleka i cukru ugotować budyń.",
-        "Twaróg ugnieść na gładko. Gdy budyń ostygnie, zmiksować z twarogiem i śmietaną.",
-        "Naleśniki posmarować nadzieniem i złożyć."
       ],
       "groups": [
         {
@@ -1245,6 +1237,14 @@
           "name": "Nadzienie",
           "size": 5
         }
+      ],
+      "steps": [
+        "Przygotować ciasto: jajka ubijać, stopniowo dodając sypkie składniki: cukier, sól, sodę.",
+        "Wlać mleko i ½ szklanki wody. Wsypać mąkę.",
+        "Z porcji ciasta usmażyć naleśniki.",
+        "Z 500 ml mleka i cukru ugotować budyń.",
+        "Twaróg ugnieść na gładko. Gdy budyń ostygnie, zmiksować z twarogiem i śmietaną.",
+        "Naleśniki posmarować nadzieniem i złożyć."
       ]
     },
     {
@@ -5206,6 +5206,17 @@
       "b": 11,
       "t": 0.2,
       "w": 0.7
+    },
+    "w1797018827130-13": {
+      "id": "w1797018827130-13",
+      "name": "śmietana",
+      "unit": "łyżka",
+      "dept": "Nabiał i jajka",
+      "g": 15,
+      "kcal": 180,
+      "b": 2.7,
+      "t": 18,
+      "w": 3.5
     }
   }
 }
