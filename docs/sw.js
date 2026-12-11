@@ -1,5 +1,5 @@
 // Plik tworzony automatycznie: pamięta książkę w telefonie, żeby działała bez internetu.
-const CACHE = 'ksiazka-2cffee04-6b73-47f7-a036-14d22a299c7a'
+const CACHE = 'ksiazka-620fa2ee-bd12-47b4-9a4e-67290f34bc2e'
 const FILES = ["index.html","ikona.png","ikona.svg","manifest.webmanifest","assets/index-CR_C3lBv.js","assets/figtree-latin-ext-wght-normal-DCwSJGxG.woff2","assets/figtree-latin-wght-normal-D_ZTVpCC.woff2","assets/index-BhVg6kEq.css","assets/literata-cyrillic-ext-wght-normal-CGKlZYBf.woff2","assets/literata-cyrillic-wght-normal-DLqwHbi6.woff2","assets/literata-greek-ext-wght-normal-e3e57Shi.woff2","assets/literata-greek-wght-normal-CO1l-giJ.woff2","assets/literata-latin-ext-wght-normal-BnEbWgdZ.woff2","assets/literata-latin-wght-normal-DLxlUchJ.woff2","assets/literata-vietnamese-wght-normal-LcSrhZ7T.woff2","ksiazka.json"]
 
 self.addEventListener('install', (e) => {

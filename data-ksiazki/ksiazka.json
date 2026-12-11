@@ -737,7 +737,7 @@
     {
       "id": "r1797015290622",
       "title": "Gofry",
-      "intro": "",
+      "intro": "Dwie wersje ciasta do wyboru.",
       "minutes": null,
       "servings": null,
       "ingredients": [
@@ -768,19 +768,49 @@
         [
           "w1797015283951-2",
           1
+        ],
+        [
+          "w1797015289282-0",
+          3
+        ],
+        [
+          "w1797015283951-2",
+          1
+        ],
+        [
+          "w1797015289282-4",
+          0.25
+        ],
+        [
+          "w1797015283951-1",
+          0.5
+        ],
+        [
+          "jajko",
+          4
+        ],
+        [
+          "w1797015291474-5",
+          0.75
+        ],
+        [
+          "w1797015291474-6",
+          0.5
         ]
       ],
       "steps": [
-        "Druga wersja:",
-        "3 szklanki mąki,",
-        "1 łyżeczka proszku do pieczenia,",
-        "¼ łyżeczki sody,",
-        "½ szklanki cukru,",
-        "4 jajka,",
-        "¾ szklanki wody,",
-        "½ szklanki oleju."
+        "W zeszycie nie ma opisu przygotowania."
       ],
-      "numbered": false
+      "groups": [
+        {
+          "name": "Pierwsza wersja",
+          "size": 7
+        },
+        {
+          "name": "Druga wersja",
+          "size": 7
+        }
+      ]
     },
     {
       "id": "r1797015291474",
@@ -2169,6 +2199,22 @@
           1
         ],
         [
+          "maka",
+          500
+        ],
+        [
+          "w1797015283951-0",
+          2
+        ],
+        [
+          "w1797015281653-6",
+          2
+        ],
+        [
+          "w1797015309778-9",
+          200
+        ],
+        [
           "w1797015292850-6",
           250
         ],
@@ -2194,14 +2240,17 @@
         ]
       ],
       "steps": [
-        "Ciasto: mąkę i sól wymieszać, dodać ciepłą wodę z łyżką masła.",
-        "Ciasto można też zrobić z ½ kg mąki, 2 żółtek, 2 łyżek oleju i 200 ml ciepłej wody.",
+        "Ciasto: mąkę i sól wymieszać, dodać ciepłą wodę z łyżką masła. Druga wersja: wodę też dodać ciepłą.",
         "Wszystko mieszasz, wyrabiasz, rozwałkowujesz i nadziewasz farszem. Gotujesz.",
         "Farsz: ziemniaki gotujesz, cebulę dusisz, przeciskasz, ser też i mieszasz."
       ],
       "groups": [
         {
           "name": "Ciasto",
+          "size": 4
+        },
+        {
+          "name": "Ciasto (druga wersja)",
           "size": 4
         },
         {
