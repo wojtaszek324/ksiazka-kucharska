@@ -4807,7 +4807,7 @@
     {
       "id": "r1797021888943",
       "title": "Drożdżówki bez drożdży z porzeczkami i kruszonką",
-      "intro": "Z Instagrama (jablko_gruszka_i_pietruszka). Twarogowe bułeczki; według autorki sztuka ma ok. 310 kcal. Porzeczki można zastąpić innymi owocami, a odżywkę kaszą manną lub mąką.",
+      "intro": "",
       "minutes": null,
       "servings": 4,
       "ingredients": [
@@ -4828,7 +4828,7 @@
           100
         ],
         [
-          "w1797021888943-5",
+          "w1797022693763-5",
           30
         ],
         [
@@ -8249,6 +8249,17 @@
       "b": 0,
       "t": 0,
       "w": 0
+    },
+    "w1797022693763-5": {
+      "id": "w1797022693763-5",
+      "name": "odżywka białkowa waniliowa lub kasza manna",
+      "unit": "g",
+      "dept": "Inne",
+      "g": 1,
+      "kcal": 380,
+      "b": 75,
+      "t": 6,
+      "w": 8
     }
   },
   "ulubione": [
