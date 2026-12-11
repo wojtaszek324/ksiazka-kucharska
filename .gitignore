@@ -1,0 +1,8 @@
+node_modules
+dist
+.env*
+.claude
+zdjecia/*
+!zdjecia/.gitkeep
+data-ksiazki/*.kopia
+data-ksiazki/*.tmp

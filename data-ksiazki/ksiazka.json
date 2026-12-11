@@ -1,0 +1,26 @@
+{
+  "zakupy": {},
+  "usuniete": [],
+  "kategorie": [
+    {
+      "id": "Śniadania",
+      "name": "Śniadania"
+    },
+    {
+      "id": "Zupy",
+      "name": "Zupy"
+    },
+    {
+      "id": "Dania główne",
+      "name": "Dania główne"
+    },
+    {
+      "id": "Desery",
+      "name": "Desery"
+    }
+  ],
+  "kategoriePrzepisow": {},
+  "podkategorie": [],
+  "przypisania": {},
+  "przepisy": []
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Książka kucharska",
+  "short_name": "Przepisy",
+  "lang": "pl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5eee3",
+  "theme_color": "#f5eee3",
+  "icons": [{ "src": "ikona.png", "sizes": "512x512", "type": "image/png" }]
+}
