@@ -10,7 +10,7 @@ export function LeftContent({ recipe }) {
       <p className="category">{recipe.category}</p>
       <h1>{recipe.title}</h1>
       {recipe.intro && <p className="intro">{recipe.intro}</p>}
-      <p className="meta">{recipe.minutes ? `${recipe.minutes} min, ` : ''}porcje: {recipe.servings}</p>
+      <p className="meta">{[recipe.minutes && `${recipe.minutes} min`, recipe.servings && `porcje: ${recipe.servings}`].filter(Boolean).join(', ')}</p>
       <h2>Składniki</h2>
       <ul className="ingredients">
         {recipe.ingredients.map(([id, amount]) => (
@@ -28,8 +28,8 @@ export function RightContent({ recipe }) {
       <h2>Przygotowanie</h2>
       <ol className="steps">{recipe.steps.map((s, i) => <li key={i}>{s}</li>)}</ol>
       <div className="page-foot">
-        <h2>W jednej porcji</h2>
-        <Macros values={perServing(sumMacros(recipe.ingredients), recipe.servings)} />
+        <h2>{recipe.servings ? 'W jednej porcji' : 'W całym przepisie'}</h2>
+        <Macros values={perServing(sumMacros(recipe.ingredients), recipe.servings || 1)} />
         {unknown.length > 0 && <p className="hint left">Bez danych o: {unknown.join(', ')}.</p>}
       </div>
     </>

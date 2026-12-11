@@ -70,7 +70,7 @@ export default function RecipeForm({ categories, recipe, onSave }) {
               </select>
             </label>
             <label>Czas (min)<input inputMode="numeric" {...field('minutes')} /></label>
-            <label>Porcje<input inputMode="numeric" {...field('servings')} /></label>
+            <label>Porcje (puste: nie podano)<input inputMode="numeric" {...field('servings')} /></label>
             <label className="wide">Krótki opis (nieobowiązkowo)<input {...field('intro')} maxLength={300} /></label>
           </div>
           <h2>Składniki</h2>

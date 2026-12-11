@@ -50,7 +50,7 @@ export function formFromData(data, cats) {
   const cat = cats.find((c) => low(c.name) === low(data.category || ''))
   return {
     title: data.title || '', categoryId: cat?.id || '', minutes: data.minutes ? text(data.minutes) : '',
-    servings: text(Math.round(data.servings) || 4), intro: data.intro || '',
+    servings: data.servings ? text(Math.round(data.servings)) : '', intro: data.intro || '',
     rows: (data.ingredients || []).map((i) => {
       const unit = UNITS.includes(i.unit) ? i.unit : 'szt.'
       const known = findProduct(i.name, unit)
@@ -72,7 +72,7 @@ export function recipeFromForm(form, id) {
   const servings = toNumber(form.servings)
   const minutes = toNumber(form.minutes)
   if (!title) return { error: 'Wpisz nazwę przepisu.' }
-  if (!Number.isInteger(servings) || servings < 1) return { error: 'Liczba porcji musi być liczbą całkowitą od 1.' }
+  if (servings !== null && (!Number.isInteger(servings) || servings < 1)) return { error: 'Liczba porcji musi być liczbą całkowitą od 1 albo pustym polem.' }
   if (Number.isNaN(minutes)) return { error: 'Czas podaj w minutach, na przykład 45.' }
   if (!rows.length) return { error: 'Dodaj co najmniej jeden składnik.' }
   for (const r of rows) {

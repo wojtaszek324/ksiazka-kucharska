@@ -75,7 +75,7 @@ export default function App() {
   const toggle = (id) => setList((l) => {
     const next = { ...l }
     if (next[id]) delete next[id]
-    else next[id] = allRecipes.find((r) => r.id === id).servings
+    else next[id] = allRecipes.find((r) => r.id === id).servings || 1
     return next
   })
   const setPortions = (id, n) => setList((l) => ({ ...l, [id]: Math.max(1, n) }))

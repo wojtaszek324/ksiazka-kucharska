@@ -7,7 +7,7 @@ import Stepper from '../components/Stepper.jsx'
 export default function Calculator({ recipes, id }) {
   const recipe = recipes.find((r) => r.id === id)
   const [items, setItems] = useState(recipe ? recipe.ingredients : [])
-  const [portions, setPortions] = useState(recipe ? recipe.servings : 1)
+  const [portions, setPortions] = useState(recipe?.servings || 1)
   const unused = Object.values(products).filter((p) => !items.some(([i]) => i === p.id))
 
   return (

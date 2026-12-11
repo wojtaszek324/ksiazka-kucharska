@@ -13,7 +13,7 @@ export default function Shopping({ recipes, list, toggle, setPortions }) {
   const totals = {}
   for (const r of chosen)
     for (const [id, amount] of r.ingredients)
-      totals[id] = (totals[id] || 0) + (amount * list[r.id]) / r.servings
+      totals[id] = (totals[id] || 0) + (amount * list[r.id]) / (r.servings || 1)
   const ids = Object.keys(totals)
   const depts = [...new Set(ids.map((id) => products[id].dept))].sort((a, b) => a.localeCompare(b, 'pl'))
 
