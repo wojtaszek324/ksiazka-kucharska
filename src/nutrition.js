@@ -40,11 +40,11 @@ const FORMS = {
   'łyżeczka': { one: 'łyżeczka', few: 'łyżeczki', many: 'łyżeczek', other: 'łyżeczki' },
 }
 const rules = new Intl.PluralRules('pl')
-const round = (n) => Math.round(n * 10) / 10
+const round = (n) => Math.round(n * 100) / 100
 export const amountLabel = (id, amount, max) => {
   if (!amount && !max) return 'do smaku'
   const { unit } = products[id]
   const n = round(max ?? amount)
-  const from = max != null ? `${fmt(round(amount), 1)}–` : ''
-  return `${from}${fmt(n, 1)} ${FORMS[unit]?.[rules.select(n)] ?? unit}`
+  const from = max != null ? `${fmt(round(amount), 2)}–` : ''
+  return `${from}${fmt(n, 2)} ${FORMS[unit]?.[rules.select(n)] ?? unit}`
 }

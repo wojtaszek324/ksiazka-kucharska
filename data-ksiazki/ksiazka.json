@@ -101,7 +101,14 @@
     "r1797015320068": "Ryby",
     "r1797015326292": "Desery",
     "r1797019949853": "Przetwory",
-    "r1797019950647": "Dania główne"
+    "r1797019950647": "Dania główne",
+    "r1797020287628": "Desery",
+    "r1797020288504": "Dodatki i polewy",
+    "r1797020289370": "Śniadania",
+    "r1797020290237": "Dodatki i polewy",
+    "r1797020291081": "Dania główne",
+    "r1797020291911": "Dania główne",
+    "r1797020292814": "Dania główne"
   },
   "podkategorie": [],
   "przypisania": {
@@ -3281,6 +3288,340 @@
       "steps": [
         "W poście nie ma opisu przygotowania. Na filmie: tortilla z warstwą jajka, sałatą i kurczakiem, złożona na pół."
       ]
+    },
+    {
+      "id": "r1797020287628",
+      "title": "Cytrynowy mus",
+      "intro": "Z Instagrama (sono.aleksandra). Można podawać w wydrążonych cytrynach albo w kieliszkach.",
+      "minutes": null,
+      "servings": null,
+      "ingredients": [
+        [
+          "w1797020287628-0",
+          250
+        ],
+        [
+          "jajko",
+          2
+        ],
+        [
+          "w1797015283001-2",
+          40,
+          50
+        ],
+        [
+          "w1797015298456-7",
+          0
+        ],
+        [
+          "w1797020287628-4",
+          50
+        ]
+      ],
+      "steps": [
+        "Cytryny sparzyć wrzątkiem i wydrążyć. Miąższ przetrzeć przez sitko, żeby został sam sok. Wydrążone cytryny przelać wrzątkiem i osuszyć.",
+        "Oddzielić żółtka od białek. Białka ubić na sztywną pianę, a żółtka zmiksować z cukrem pudrem.",
+        "Do żółtek dodać mascarpone i wymieszać na jednolitą masę. Dodać ok. 50 ml soku z cytryny i znów wymieszać. Spróbować i w razie potrzeby dodać soku albo cukru.",
+        "Dodać ubite białka i delikatnie wymieszać.",
+        "Przełożyć do cytryn lub kieliszków i wstawić do lodówki na min. 3 h. Przed podaniem posypać startą skórką z cytryny."
+      ]
+    },
+    {
+      "id": "r1797020288504",
+      "title": "Fryteczki z marchewki",
+      "intro": "Z Instagrama (biedanizm). Na 1 blaszkę.",
+      "minutes": null,
+      "servings": null,
+      "ingredients": [
+        [
+          "marchew",
+          3
+        ],
+        [
+          "w1797015281653-6",
+          1
+        ],
+        [
+          "w1797015283001-3",
+          1
+        ],
+        [
+          "w1797020288504-3",
+          0.25
+        ],
+        [
+          "w1797020288504-4",
+          1
+        ],
+        [
+          "cynamon",
+          0.25
+        ],
+        [
+          "w1797015319355-4",
+          0.75
+        ],
+        [
+          "w1797015284960-13",
+          0
+        ]
+      ],
+      "steps": [
+        "Piekarnik nagrzać do 200°C. Marchewki obrać i pokroić w bardzo cienkie słupki.",
+        "Polać olejem i dokładnie wymasować.",
+        "Równomiernie posypać mąką i przyprawami. Nie solić przed pieczeniem, bo marchewka zrobi się mokra.",
+        "Ułożyć na blaszce tak, żeby słupki się nie stykały, i piec 20 minut.",
+        "Po wyjęciu posolić."
+      ]
+    },
+    {
+      "id": "r1797020289370",
+      "title": "Zapiekana chałka z ubitą fetą",
+      "intro": "Z Instagrama (dominikczeronek). Słodko-słona, chrupiąca z wierzchu i miękka w środku. Mleka: kilka łyżek, pomidorków: kilka. Do fety nie dodawać soli. Dokładne wykonanie jest na filmie.",
+      "minutes": null,
+      "servings": null,
+      "ingredients": [
+        [
+          "w1797020289369-0",
+          4
+        ],
+        [
+          "w1797020289369-1",
+          200
+        ],
+        [
+          "w1797015283001-1",
+          0
+        ],
+        [
+          "oliwa",
+          2
+        ],
+        [
+          "w1797015284960-14",
+          0
+        ],
+        [
+          "maslo",
+          80
+        ],
+        [
+          "cukier",
+          40
+        ],
+        [
+          "w1797015289282-2",
+          2
+        ],
+        [
+          "w1797015284960-13",
+          1
+        ],
+        [
+          "w1797019950647-5",
+          0
+        ]
+      ],
+      "steps": [
+        "Piec 10 min w 180°C, obrócić i piec jeszcze 5 min."
+      ]
+    },
+    {
+      "id": "r1797020290237",
+      "title": "Krem z białej czekolady",
+      "intro": "Z Instagrama (bankietowka.pl). Tylko biała czekolada i śmietanka 36%.",
+      "minutes": null,
+      "servings": null,
+      "ingredients": [
+        [
+          "w1797020290237-0",
+          100
+        ],
+        [
+          "w1797020290237-1",
+          300
+        ]
+      ],
+      "steps": [
+        "Czekoladę rozpuścić w 200 ml gorącej śmietanki. Odczekać kilka minut i zblendować na gładko.",
+        "Wstawić do lodówki na min. 8 h, najlepiej do następnego dnia.",
+        "Dolać 100 ml zimnej śmietanki i zblendować. W lodówce krem jeszcze stężeje.",
+        "Do tortu: w gorącej śmietance rozpuścić 1 łyżeczkę żelatyny namoczonej w 5 łyżeczkach wody."
+      ]
+    },
+    {
+      "id": "r1797020291081",
+      "title": "Kurczak w stylu koreańskim",
+      "intro": "Z Instagrama (cocoolanut). Według autorki porcja ma 247 kcal. Dokładne wykonanie jest na filmie.",
+      "minutes": null,
+      "servings": 2,
+      "ingredients": [
+        [
+          "w1797019950647-7",
+          200
+        ],
+        [
+          "w1797020291080-2",
+          10
+        ],
+        [
+          "w1797020291080-3",
+          10
+        ],
+        [
+          "w1797020291080-5",
+          2
+        ],
+        [
+          "w1797020291080-6",
+          2
+        ],
+        [
+          "w1797015289282-2",
+          1
+        ],
+        [
+          "w1797020291081-8",
+          1
+        ],
+        [
+          "w1797015319355-6",
+          1
+        ],
+        [
+          "w1797020291081-10",
+          1
+        ]
+      ],
+      "groups": [
+        {
+          "name": "Kurczak",
+          "size": 3
+        },
+        {
+          "name": "Sos",
+          "size": 6
+        }
+      ],
+      "steps": [
+        "Kurczaka obtoczyć w skrobi i usmażyć na oliwie. Składniki sosu wymieszać i połączyć z kurczakiem.",
+        "Podawać z ryżem, posypane szczypiorkiem i sezamem."
+      ]
+    },
+    {
+      "id": "r1797020291911",
+      "title": "Tortellini z suszonymi pomidorami i szpinakiem",
+      "intro": "Z Instagrama (onatugotuje). Na obiad albo kolację, bez mięsa.",
+      "minutes": null,
+      "servings": null,
+      "ingredients": [
+        [
+          "w1797020291911-0",
+          200
+        ],
+        [
+          "w1797015284959-8",
+          400
+        ],
+        [
+          "smietanka",
+          100
+        ],
+        [
+          "w1797015303608-3",
+          150
+        ],
+        [
+          "w1797020291911-4",
+          70
+        ],
+        [
+          "w1797020291911-5",
+          20
+        ],
+        [
+          "w1797015296345-2",
+          6
+        ],
+        [
+          "w1797020291911-7",
+          1
+        ],
+        [
+          "czosnek",
+          2
+        ],
+        [
+          "oliwa",
+          0
+        ],
+        [
+          "w1797015284960-14",
+          0
+        ],
+        [
+          "w1797015284960-13",
+          0
+        ]
+      ],
+      "steps": [
+        "Na oliwie podsmażyć cebulę i czosnek. Dodać pokrojone suszone pomidory i smażyć ok. 5 min na średnim ogniu.",
+        "Dolać bulion. Gdy zacznie wrzeć, wrzucić tortellini i gotować al dente, jak podano na opakowaniu.",
+        "Dolać śmietankę, wrzucić cheddar, doprawić i chwilę zagotować.",
+        "Na koniec dodać szpinak, odczekać, aż zwiędnie, i wymieszać."
+      ]
+    },
+    {
+      "id": "r1797020292814",
+      "title": "Glazurowane boczniaki",
+      "intro": "Z Instagrama (karolina.pacocha). Mąki kukurydzianej: kilka łyżek.",
+      "minutes": null,
+      "servings": null,
+      "ingredients": [
+        [
+          "w1797020292813-0",
+          250
+        ],
+        [
+          "w1797020292813-1",
+          0
+        ],
+        [
+          "w1797015294916-6",
+          0
+        ],
+        [
+          "w1797020292814-3",
+          0
+        ],
+        [
+          "w1797020291080-6",
+          2
+        ],
+        [
+          "w1797020291080-5",
+          1
+        ],
+        [
+          "w1797020292814-6",
+          1
+        ],
+        [
+          "w1797015309778-9",
+          25
+        ],
+        [
+          "w1797020292814-8",
+          0
+        ]
+      ],
+      "steps": [
+        "Boczniaki umyć i odciąć najtwardsze części ogonków.",
+        "Dokładnie obtoczyć w mące kukurydzianej wymieszanej z solą.",
+        "Smażyć z obu stron na rozgrzanym oleju na złoto. Odsączyć na ręczniku papierowym.",
+        "Z przypraw, keczupu, sosu sojowego, soku z cytryny i wody zrobić marynatę. Obtoczyć w niej boczniaki.",
+        "Posypać sezamem i szczypiorkiem."
+      ]
     }
   ],
   "produkty": {
@@ -5516,6 +5857,259 @@
       "b": 23,
       "t": 1.5,
       "w": 0
+    },
+    "w1797020287628-0": {
+      "id": "w1797020287628-0",
+      "name": "mascarpone",
+      "unit": "g",
+      "dept": "Nabiał i jajka",
+      "g": 1,
+      "kcal": 430,
+      "b": 4.5,
+      "t": 44,
+      "w": 3.5
+    },
+    "w1797020287628-4": {
+      "id": "w1797020287628-4",
+      "name": "sok z cytryny",
+      "unit": "ml",
+      "dept": "Warzywa i owoce",
+      "g": 1,
+      "kcal": 22,
+      "b": 0.4,
+      "t": 0.2,
+      "w": 7
+    },
+    "w1797020288504-3": {
+      "id": "w1797020288504-3",
+      "name": "chilli",
+      "unit": "łyżeczka",
+      "dept": "Przyprawy i oleje",
+      "g": 2,
+      "kcal": 280,
+      "b": 14,
+      "t": 13,
+      "w": 50
+    },
+    "w1797020288504-4": {
+      "id": "w1797020288504-4",
+      "name": "czosnek granulowany",
+      "unit": "łyżeczka",
+      "dept": "Przyprawy i oleje",
+      "g": 3,
+      "kcal": 330,
+      "b": 17,
+      "t": 0.7,
+      "w": 73
+    },
+    "w1797020289369-0": {
+      "id": "w1797020289369-0",
+      "name": "chałka (gruba kromka)",
+      "unit": "szt.",
+      "dept": "Pieczywo",
+      "g": 40,
+      "kcal": 330,
+      "b": 8,
+      "t": 8,
+      "w": 55
+    },
+    "w1797020289369-1": {
+      "id": "w1797020289369-1",
+      "name": "feta",
+      "unit": "g",
+      "dept": "Nabiał i jajka",
+      "g": 1,
+      "kcal": 265,
+      "b": 14,
+      "t": 21,
+      "w": 4
+    },
+    "w1797020290237-0": {
+      "id": "w1797020290237-0",
+      "name": "biała czekolada",
+      "unit": "g",
+      "dept": "Produkty sypkie",
+      "g": 1,
+      "kcal": 560,
+      "b": 6,
+      "t": 33,
+      "w": 58
+    },
+    "w1797020290237-1": {
+      "id": "w1797020290237-1",
+      "name": "śmietanka 36%",
+      "unit": "ml",
+      "dept": "Nabiał i jajka",
+      "g": 1,
+      "kcal": 340,
+      "b": 2,
+      "t": 36,
+      "w": 3
+    },
+    "w1797020291080-2": {
+      "id": "w1797020291080-2",
+      "name": "mąka ziemniaczana",
+      "unit": "g",
+      "dept": "Produkty sypkie",
+      "g": 1,
+      "kcal": 340,
+      "b": 0.1,
+      "t": 0.1,
+      "w": 85
+    },
+    "w1797020291080-3": {
+      "id": "w1797020291080-3",
+      "name": "oliwa",
+      "unit": "g",
+      "dept": "Przyprawy i oleje",
+      "g": 1,
+      "kcal": 884,
+      "b": 0,
+      "t": 100,
+      "w": 0
+    },
+    "w1797020291080-5": {
+      "id": "w1797020291080-5",
+      "name": "sos sojowy",
+      "unit": "łyżka",
+      "dept": "Przyprawy i oleje",
+      "g": 18,
+      "kcal": 60,
+      "b": 6,
+      "t": 0,
+      "w": 8
+    },
+    "w1797020291080-6": {
+      "id": "w1797020291080-6",
+      "name": "keczup",
+      "unit": "łyżka",
+      "dept": "Przyprawy i oleje",
+      "g": 17,
+      "kcal": 110,
+      "b": 1.5,
+      "t": 0.2,
+      "w": 25
+    },
+    "w1797020291081-8": {
+      "id": "w1797020291081-8",
+      "name": "ocet ryżowy",
+      "unit": "łyżeczka",
+      "dept": "Przyprawy i oleje",
+      "g": 5,
+      "kcal": 20,
+      "b": 0,
+      "t": 0,
+      "w": 0.5
+    },
+    "w1797020291081-10": {
+      "id": "w1797020291081-10",
+      "name": "sos ostry (np. sriracha)",
+      "unit": "łyżeczka",
+      "dept": "Przyprawy i oleje",
+      "g": 5,
+      "kcal": 95,
+      "b": 2,
+      "t": 1,
+      "w": 19
+    },
+    "w1797020291911-0": {
+      "id": "w1797020291911-0",
+      "name": "tortellini z serem",
+      "unit": "g",
+      "dept": "Mrożonki",
+      "g": 1,
+      "kcal": 300,
+      "b": 12,
+      "t": 8,
+      "w": 45
+    },
+    "w1797020291911-4": {
+      "id": "w1797020291911-4",
+      "name": "ser cheddar",
+      "unit": "g",
+      "dept": "Nabiał i jajka",
+      "g": 1,
+      "kcal": 400,
+      "b": 25,
+      "t": 33,
+      "w": 1.3
+    },
+    "w1797020291911-5": {
+      "id": "w1797020291911-5",
+      "name": "ser grana padano",
+      "unit": "g",
+      "dept": "Nabiał i jajka",
+      "g": 1,
+      "kcal": 390,
+      "b": 33,
+      "t": 28,
+      "w": 0
+    },
+    "w1797020291911-7": {
+      "id": "w1797020291911-7",
+      "name": "cebula szalotka",
+      "unit": "szt.",
+      "dept": "Warzywa i owoce",
+      "g": 40,
+      "kcal": 72,
+      "b": 2.5,
+      "t": 0.1,
+      "w": 17
+    },
+    "w1797020292813-0": {
+      "id": "w1797020292813-0",
+      "name": "boczniaki",
+      "unit": "g",
+      "dept": "Warzywa i owoce",
+      "g": 1,
+      "kcal": 33,
+      "b": 3.3,
+      "t": 0.4,
+      "w": 6
+    },
+    "w1797020292813-1": {
+      "id": "w1797020292813-1",
+      "name": "mąka kukurydziana",
+      "unit": "łyżka",
+      "dept": "Produkty sypkie",
+      "g": 10,
+      "kcal": 360,
+      "b": 7,
+      "t": 1.5,
+      "w": 78
+    },
+    "w1797020292814-3": {
+      "id": "w1797020292814-3",
+      "name": "przyprawy: sól, pieprz, papryka słodka i wędzona, czosnek, cebulka, curry",
+      "unit": "szczypta",
+      "dept": "Przyprawy i oleje",
+      "g": 0.5,
+      "kcal": 300,
+      "b": 12,
+      "t": 8,
+      "w": 50
+    },
+    "w1797020292814-6": {
+      "id": "w1797020292814-6",
+      "name": "sok z cytryny",
+      "unit": "łyżeczka",
+      "dept": "Warzywa i owoce",
+      "g": 5,
+      "kcal": 22,
+      "b": 0.4,
+      "t": 0.2,
+      "w": 7
+    },
+    "w1797020292814-8": {
+      "id": "w1797020292814-8",
+      "name": "sezam i szczypiorek (do podania)",
+      "unit": "g",
+      "dept": "Inne",
+      "g": 1,
+      "kcal": 500,
+      "b": 17,
+      "t": 45,
+      "w": 15
     }
   }
 }
