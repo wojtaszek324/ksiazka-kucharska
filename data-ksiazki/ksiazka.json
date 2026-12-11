@@ -752,7 +752,7 @@
         ],
         [
           "maslo",
-          250
+          25
         ],
         [
           "w1797015280980-7",
@@ -799,9 +799,6 @@
           0.5
         ]
       ],
-      "steps": [
-        "W zeszycie nie ma opisu przygotowania."
-      ],
       "groups": [
         {
           "name": "Pierwsza wersja",
@@ -811,6 +808,9 @@
           "name": "Druga wersja",
           "size": 7
         }
+      ],
+      "steps": [
+        "W zeszycie nie ma opisu przygotowania."
       ]
     },
     {
