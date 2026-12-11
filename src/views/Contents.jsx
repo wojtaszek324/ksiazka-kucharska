@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { pageOf } from '../data/recipes.js'
-import { READ_ONLY } from '../storage.js'
+import { CAN_EDIT } from '../storage.js'
 import { NO_CATEGORY } from '../useCategories.js'
 
 // Nazwa zajęta przez inną pozycję (bez względu na wielkość liter).
@@ -80,7 +80,7 @@ export default function Contents({ recipes, categories, list, toggle, restore, r
     <section className="sheet">
       <div className="toc-head">
         <h1>Spis treści</h1>
-        {!READ_ONLY && <button className="btn" aria-pressed={editing} onClick={() => setEditing(!editing)}>
+        {CAN_EDIT && <button className="btn" aria-pressed={editing} onClick={() => setEditing(!editing)}>
           {editing ? 'Gotowe' : 'Edytuj kategorie'}
         </button>}
       </div>

@@ -1,24 +1,28 @@
-// Zapis danych: w przeglądarce (localStorage) i w pliku data-ksiazki/ksiazka.json na komputerze.
-// Plik jest ważniejszy: przy starcie jego zawartość nadpisuje dane przeglądarki.
-// Z książki może korzystać kilka urządzeń naraz, więc wysyłamy tylko to, co się zmieniło.
-const KEYS = ['zakupy', 'usuniete', 'kategorie', 'kategoriePrzepisow', 'podkategorie', 'przypisania', 'przepisy', 'produkty']
-const CHECK_MS = 5000
+// Zapis danych książki. Dwa tryby:
+// – laptop (`npm run dev`): localStorage + plik data-ksiazki/ksiazka.json przez serwer aplikacji,
+// – strona na GitHub Pages: dane z repozytorium; zmiany zapisuje GitHub API, jeśli podano klucz.
+// Lista zakupów na stronie zostaje tylko w tym urządzeniu.
+import { KEYS, isPlain } from './shared/dane.js'
+import { commitPatch, getToken, readDataFile } from './github.js'
 
-// Wersja na GitHub Pages: przepisy tylko do czytania, zapisuje się jedynie lista zakupów (w telefonie).
-export const READ_ONLY = import.meta.env.MODE === 'strona'
-let published = {}
-let publishedText = ''
+const CHECK_MS = 5000
+export const STATIC = import.meta.env.MODE === 'strona'
+export const CAN_EDIT = !STATIC || !!getToken()
+const LOCAL_ONLY = ['zakupy']
+
+let memory = {} // dane strony (tryb GitHub Pages)
+let knownText = '' // ostatnio wczytana wersja danych
+let version = null
+let stale = false
+let queue = Promise.resolve()
+const fail = (message) => window.dispatchEvent(new CustomEvent('blad-zapisu', { detail: message }))
+const fromMemory = (key) => STATIC && !LOCAL_ONLY.includes(key)
 
 export function load(key, fallback) {
-  if (READ_ONLY && key !== 'zakupy') return published[key] ?? fallback
+  if (fromMemory(key)) return memory[key] ?? fallback
   try { return JSON.parse(localStorage.getItem(key)) ?? fallback } catch { return fallback }
 }
 
-let version = null // wersja pliku, którą pokazuje ta karta
-let stale = false // ktoś inny zmienił plik
-let queue = Promise.resolve()
-
-const isPlain = (v) => v !== null && typeof v === 'object' && !Array.isArray(v)
 const differs = (a, b) => JSON.stringify(a) !== JSON.stringify(b)
 
 function changesOnly(key, old, value) {
@@ -30,7 +34,8 @@ function changesOnly(key, old, value) {
   return patch
 }
 
-function push(patch) {
+// Laptop: zmiany od razu do serwera aplikacji.
+function pushToServer(patch) {
   queue = queue.then(async () => {
     const res = await fetch('/api/dane', {
       method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(patch),
@@ -39,21 +44,51 @@ function push(patch) {
     const { before, after } = await res.json()
     if (version !== null && before !== version) stale = true
     version = after
-  }).catch(() => window.dispatchEvent(new Event('blad-zapisu')))
+  }).catch(() => fail('Nie udało się zapisać zmian w pliku. Sprawdź, czy aplikacja jest uruchomiona, i odśwież stronę.'))
+}
+
+// Strona: zmiany z jednej chwili zbieramy i zapisujemy jednym commitem.
+let pending = {}
+let timer = null
+let saving = 0
+function pushToGitHub(key, patch) {
+  if (key === 'przepisy') pending.przepisy = [...(pending.przepisy ?? []).filter((r) => !patch.some((p) => p.id === r.id)), ...patch]
+  else if (isPlain(patch) && isPlain(pending[key])) pending[key] = { ...pending[key], ...patch }
+  else pending[key] = patch
+  clearTimeout(timer)
+  timer = setTimeout(() => {
+    const batch = pending
+    pending = {}
+    saving++
+    queue = queue.then(async () => {
+      const data = await commitPatch(batch, 'Zmiana w książce (ze strony)')
+      knownText = JSON.stringify(data, null, 2)
+    }).catch((e) => fail(`Nie zapisano zmiany: ${e.message}`)).finally(() => { saving-- })
+  }, 800)
 }
 
 export function save(key, value) {
-  if (READ_ONLY && key !== 'zakupy') return
+  if (fromMemory(key)) {
+    if (!CAN_EDIT || !differs(memory[key], value)) return
+    const old = memory[key]
+    memory[key] = value
+    pushToGitHub(key, changesOnly(key, old ?? null, value))
+    return
+  }
   const json = JSON.stringify(value)
   const oldJson = localStorage.getItem(key)
   if (oldJson === json) return
   localStorage.setItem(key, json)
-  if (!READ_ONLY) push({ [key]: changesOnly(key, oldJson === null ? null : JSON.parse(oldJson), value) })
+  if (!STATIC) pushToServer({ [key]: changesOnly(key, oldJson === null ? null : JSON.parse(oldJson), value) })
 }
 
-// Wczytuje książkę od nowa, gdy zmieniła się na innym urządzeniu. Nie przerywa pisania w formularzu.
-function check() {
-  if (document.visibilityState !== 'visible' || /^#\/(dodaj|edytuj)/.test(window.location.hash)) return
+export const hasUnsaved = () => saving > 0 || Object.keys(pending).length > 0
+
+const editing = () => /^#\/(dodaj|edytuj)/.test(window.location.hash)
+
+// Laptop: wczytuje książkę od nowa, gdy zmieniła się na innym urządzeniu.
+function checkServer() {
+  if (document.visibilityState !== 'visible' || editing()) return
   queue = queue.then(async () => {
     const res = await fetch('/api/dane', { cache: 'no-store' })
     if (!res.ok) return
@@ -61,23 +96,32 @@ function check() {
   }).catch(() => {}) // komputer wyłączony: spróbujemy później
 }
 
-async function initReadOnly() {
-  const read = async () => {
-    const res = await fetch('./ksiazka.json', { cache: 'no-cache' })
-    if (!res.ok) throw new Error(`Nie można wczytać przepisów (${res.status})`)
-    return res.text()
+// Strona: z kluczem czytamy prosto z repozytorium (od razu najnowsze), bez klucza – opublikowany plik.
+async function readSite() {
+  if (getToken()) {
+    try { return await readDataFile() } catch (e) {
+      if (e.status) fail(`${e.message} Edycja jest wyłączona do czasu poprawienia klucza.`)
+    }
   }
-  publishedText = await read()
-  published = JSON.parse(publishedText)
+  const res = await fetch('./ksiazka.json', { cache: 'no-cache' })
+  if (!res.ok) throw new Error(`Nie można wczytać przepisów (${res.status})`)
+  return res.text()
+}
+
+async function initSite() {
+  knownText = await readSite()
+  const { zakupy, ...data } = JSON.parse(knownText)
+  memory = data
   navigator.serviceWorker?.register('./sw.js').catch(console.error)
   document.addEventListener('visibilitychange', async () => {
-    if (document.visibilityState !== 'visible') return
-    try { if (await read() !== publishedText) window.location.reload() } catch { /* brak internetu */ }
+    if (document.visibilityState !== 'visible' || editing() || hasUnsaved()) return
+    try { if (await readSite() !== knownText) window.location.reload() } catch { /* brak internetu */ }
   })
+  window.addEventListener('beforeunload', (e) => { if (hasUnsaved()) e.preventDefault() })
 }
 
 export async function initStorage() {
-  if (READ_ONLY) return initReadOnly()
+  if (STATIC) return initSite()
   const res = await fetch('/api/dane', { cache: 'no-store' })
   if (!res.ok) throw new Error(`Nie można wczytać danych (${res.status})`)
   version = res.headers.get('X-Wersja')
@@ -86,6 +130,6 @@ export async function initStorage() {
     if (key in file) localStorage.setItem(key, JSON.stringify(file[key]))
     else localStorage.removeItem(key)
   }
-  setInterval(check, CHECK_MS)
-  document.addEventListener('visibilitychange', check)
+  setInterval(checkServer, CHECK_MS)
+  document.addEventListener('visibilitychange', checkServer)
 }

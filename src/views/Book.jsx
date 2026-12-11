@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { READ_ONLY } from '../storage.js'
+import { CAN_EDIT } from '../storage.js'
 import { pageOf } from '../data/recipes.js'
 import { LeftContent, RightContent } from '../components/RecipePages.jsx'
 
@@ -83,8 +83,8 @@ export default function Book({ recipes, id, list, toggle, removeRecipe }) {
             </button>
             <a className="btn" href={`#/kalkulator/${recipe.id}`}>Makro</a>
             <button className="btn" onClick={() => window.print()}>Drukuj</button>
-            {!READ_ONLY && <a className="btn" href={`#/edytuj/${recipe.id}`}>Edytuj</a>}
-            {!READ_ONLY && <button className="btn" disabled={!!flip} onClick={() => removeRecipe(recipe.id)}>Usuń</button>}
+            {CAN_EDIT && <a className="btn" href={`#/edytuj/${recipe.id}`}>Edytuj</a>}
+            {CAN_EDIT && <button className="btn" disabled={!!flip} onClick={() => removeRecipe(recipe.id)}>Usuń</button>}
           </div>
         </div>
 

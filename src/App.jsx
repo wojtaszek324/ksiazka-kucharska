@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react'
 import { recipes as builtIn } from './data/recipes.js'
-import { READ_ONLY, load, save } from './storage.js'
+import { CAN_EDIT, STATIC, load, save } from './storage.js'
+import { getToken } from './github.js'
+import GitHub from './views/GitHub.jsx'
 import { useCategories } from './useCategories.js'
 import Contents from './views/Contents.jsx'
 import Book from './views/Book.jsx'
@@ -8,14 +10,15 @@ import Shopping from './views/Shopping.jsx'
 import Calculator from './views/Calculator.jsx'
 import RecipeForm from './views/RecipeForm.jsx'
 
-// Adresy: #/ , #/przepis/<id> , #/zakupy , #/kalkulator/<id> , #/dodaj , #/edytuj/<id>
+// Adresy: #/ , #/przepis/<id> , #/zakupy , #/kalkulator/<id> , #/dodaj , #/edytuj/<id> , #/github
 const readHash = () => window.location.hash.replace(/^#\//, '').split('/')
 
 const NAV = [
   ['', 'Spis treści'],
   ['zakupy', 'Lista zakupów'],
   ['kalkulator', 'Kalkulator'],
-  ...(READ_ONLY ? [] : [['dodaj', 'Dodaj przepis']]),
+  ...(CAN_EDIT ? [['dodaj', 'Dodaj przepis']] : []),
+  ...(STATIC ? [['github', getToken() ? 'Edycja włączona' : 'Włącz edycję']] : []),
 ]
 
 export default function App() {
@@ -25,7 +28,7 @@ export default function App() {
   // Usunięte przepisy: lista id. Przepis znika z książki, ale można go przywrócić.
   const [deleted, setDeleted] = useState(() => load('usuniete', []))
   const [justDeleted, setJustDeleted] = useState(null)
-  const [saveFailed, setSaveFailed] = useState(false)
+  const [saveFailed, setSaveFailed] = useState('')
   // Przepisy użytkownika. Ten sam id co wbudowany = poprawiona wersja wbudowanego.
   const [own, setOwn] = useState(() => load('przepisy', []))
   const allRecipes = [
@@ -45,7 +48,7 @@ export default function App() {
   }, [])
 
   useEffect(() => {
-    const onFail = () => setSaveFailed(true)
+    const onFail = (e) => setSaveFailed(e.detail || 'Nie udało się zapisać zmian.')
     window.addEventListener('blad-zapisu', onFail)
     return () => window.removeEventListener('blad-zapisu', onFail)
   }, [])
@@ -82,17 +85,18 @@ export default function App() {
 
   const count = Object.keys(list).length
   const active = view === 'przepis' || view === 'edytuj' ? '' : view
-  const edited = view === 'edytuj' && !READ_ONLY && recipes.find((r) => r.id === param)
+  const edited = view === 'edytuj' && CAN_EDIT && recipes.find((r) => r.id === param)
 
   let screen
   if (view === 'przepis' && recipes.some((r) => r.id === param)) screen = <Book recipes={recipes} id={param} removeRecipe={removeRecipe} list={list} toggle={toggle} />
   else if (view === 'zakupy') screen = <Shopping recipes={recipes} list={list} toggle={toggle} setPortions={setPortions} />
   else if (view === 'kalkulator') screen = <Calculator recipes={recipes} key={param} id={param} />
-  else if (view === 'dodaj' && !READ_ONLY) screen = <RecipeForm key="nowy" categories={categories} onSave={saveRecipe} />
+  else if (view === 'github' && STATIC) screen = <GitHub />
+  else if (view === 'dodaj' && CAN_EDIT) screen = <RecipeForm key="nowy" categories={categories} onSave={saveRecipe} />
   else if (edited) screen = <RecipeForm key={param} categories={categories} recipe={edited} onSave={saveRecipe} />
   else screen = (
     <Contents recipes={recipes} categories={categories} list={list} toggle={toggle} restore={restoreRecipe} justDeleted={justDeleted}
-      removed={READ_ONLY ? [] : allRecipes.filter((r) => deleted.includes(r.id))} />
+      removed={!CAN_EDIT ? [] : allRecipes.filter((r) => deleted.includes(r.id))} />
   )
 
   return (
@@ -108,7 +112,7 @@ export default function App() {
         </nav>
       </header>
       <main>
-        {saveFailed && <p className="notice alert no-print" role="alert">Nie udało się zapisać zmian w pliku. Sprawdź, czy aplikacja jest uruchomiona, i odśwież stronę.</p>}
+        {saveFailed && <p className="notice alert no-print" role="alert">{saveFailed}</p>}
         {screen}</main>
     </>
   )

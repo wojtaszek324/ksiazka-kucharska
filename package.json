@@ -4,13 +4,16 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
+    "predev": "node scripts/synchronizuj.js || exit 0",
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
     "telefon": "vite build && vite preview --host --port 4173 --strictPort",
     "strona": "vite build --mode strona",
     "publikuj": "node scripts/publikuj.js",
-    "dodaj": "node scripts/dodaj-przepis.js"
+    "dodaj": "node scripts/dodaj-przepis.js",
+    "pobierz": "node scripts/synchronizuj.js",
+    "pretelefon": "node scripts/synchronizuj.js || exit 0"
   },
   "dependencies": {
     "@fontsource-variable/figtree": "^5.3.1",

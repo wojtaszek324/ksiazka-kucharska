@@ -5,7 +5,8 @@
 - Przepisy są danymi (przykładowe: `src/data/recipes.js`, użytkownika: `data-ksiazki/ksiazka.json`); nie wpisuj ich treści w komponentach.
 - `FLIP_MS` w `src/views/Book.jsx` musi odpowiadać czasowi animacji `.leaf` w `src/styles.css`.
 - Nie usuwaj ani nie edytuj ręcznie plików w `data-ksiazki/`: to jedyna kopia przepisów użytkownika. Przepisy dodawaj poleceniem `npm run dodaj`.
-- Dane zapisuj tylko przez `src/storage.js`; nowy klucz dopisz też w `server/data.js`.
+- Dane zapisuj tylko przez `src/storage.js`; nowy klucz dopisz w `src/shared/dane.js` (KEYS).
+- Strona na GitHub Pages zapisuje zmiany przez GitHub API (`src/github.js`). Przed edycją danych na laptopie uruchom `npm run pobierz`.
 - Folder `docs/` powstaje sam (`npm run strona`); nie edytuj go ręcznie.
 - Repozytorium jest publiczne: żadnych kluczy, haseł ani prywatnych danych w plikach.
 - Kluczy API nie umieszczaj w kodzie przeglądarki.
@@ -19,6 +20,7 @@ Gdy użytkownik poda zdjęcie lub zrzut ekranu z przepisem (w rozmowie albo w fo
 3. Zapisz plik `zdjecia/przepis.json` (UTF-8) w formacie poniżej.
 4. Uruchom `npm run dodaj -- zdjecia/przepis.json`. Przy błędzie popraw plik. Nie używaj `--zastap` bez zgody użytkownika.
 5. Wypisz użytkownikowi, co dodano i czego nie było pewne.
+0. Najpierw uruchom `npm run pobierz`, żeby mieć zmiany zrobione na stronie.
 6. Zapytaj, czy opublikować zmiany na publicznej stronie. Dopiero po zgodzie uruchom `npm run publikuj`.
 
 ```json

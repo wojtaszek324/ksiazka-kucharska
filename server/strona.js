@@ -1,15 +1,10 @@
-// Budowanie wersji na GitHub Pages (`npm run strona`): tylko do czytania, działa bez internetu.
+// Budowanie wersji na GitHub Pages (`npm run strona`): działa bez internetu; edycja po podaniu klucza GitHub.
 import { randomUUID } from 'node:crypto'
 import { readData } from './data.js'
+import { publicText } from '../src/shared/dane.js'
 
 const PUBLIC_FILES = ['index.html', 'ikona.png', 'ikona.svg', 'manifest.webmanifest']
 
-// Na stronę trafiają przepisy i kategorie, bez listy zakupów i bez usuniętych przepisów.
-function publicData() {
-  const { zakupy, ...data } = readData()
-  const deleted = data.usuniete ?? []
-  return { ...data, przepisy: (data.przepisy ?? []).filter((r) => !deleted.includes(r.id)) }
-}
 
 const serviceWorker = (files) => `// Plik tworzony automatycznie: pamięta książkę w telefonie, żeby działała bez internetu.
 const CACHE = 'ksiazka-${randomUUID()}'
@@ -49,7 +44,7 @@ export const readOnlySite = () => ({
   apply: 'build',
   generateBundle(_, bundle) {
     const files = [...new Set([...PUBLIC_FILES, ...Object.keys(bundle), 'ksiazka.json'])]
-    this.emitFile({ type: 'asset', fileName: 'ksiazka.json', source: JSON.stringify(publicData()) })
+    this.emitFile({ type: 'asset', fileName: 'ksiazka.json', source: publicText(readData()) })
     this.emitFile({ type: 'asset', fileName: 'sw.js', source: serviceWorker(files) })
   },
 })

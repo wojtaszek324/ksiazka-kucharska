@@ -29,10 +29,13 @@ Aplikacja React + Vite.
 
 ## Strona na telefon (GitHub Pages)
 
-Strona działa bez laptopa, a po pierwszym otwarciu także bez internetu. Przepisy są na niej tylko do czytania.
+Strona działa bez laptopa, a po pierwszym otwarciu także bez internetu.
 
-- Wysłanie zmian na stronę: `npm run publikuj`
 - Dodanie do iPhone'a: otwórz stronę w Safari i wybierz **Udostępnij → Do ekranu początkowego**.
+- Edycja na stronie: wybierz **Włącz edycję** i wklej klucz dostępu GitHub (instrukcja jest na tej stronie). Zmiany zapisują się w repozytorium i pojawiają się na stronie po 1–2 minutach.
+- Zmiany z laptopa wysyłasz poleceniem `npm run publikuj`. Najpierw pobiera ono zmiany zrobione na stronie.
+- `npm run dev` też najpierw pobiera zmiany ze strony. Ręcznie: `npm run pobierz`.
+- Gdy ten sam przepis zmieniono i na stronie, i na laptopie, zostaje wersja z laptopa.
 
 Strona i całe repozytorium są publiczne. Usunięty przepis znika ze strony, ale zostaje w historii na GitHubie.
 
