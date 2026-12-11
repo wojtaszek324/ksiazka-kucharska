@@ -1963,7 +1963,7 @@
     {
       "id": "r1797015307071",
       "title": "Faworki",
-      "intro": "Łyżeczki śmietany kopiaste.",
+      "intro": "",
       "minutes": null,
       "servings": null,
       "ingredients": [
@@ -1984,7 +1984,7 @@
           0.5
         ],
         [
-          "w1797015307071-4",
+          "w1797018280976-4",
           5
         ],
         [
@@ -5038,6 +5038,17 @@
       "b": 3,
       "t": 0.5,
       "w": 79
+    },
+    "w1797018280976-4": {
+      "id": "w1797018280976-4",
+      "name": "śmietana kwaśna gęsta (kopiaste)",
+      "unit": "łyżka",
+      "dept": "Nabiał i jajka",
+      "g": 15,
+      "kcal": 180,
+      "b": 2.7,
+      "t": 18,
+      "w": 3.5
     }
   }
 }
